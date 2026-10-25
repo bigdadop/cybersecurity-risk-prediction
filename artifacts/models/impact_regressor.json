@@ -1,0 +1,16 @@
+{
+  "model_type": "xgboost",
+  "params": {
+    "tfidf_max_features": 5000,
+    "n_estimators": 400,
+    "max_depth": 6,
+    "learning_rate": 0.1
+  },
+  "target": "nvd_cvss3_impact",
+  "validation": {
+    "rmse": 0.9809063548211101,
+    "mae": 0.6645916047652758,
+    "r2": 0.5709776109363103,
+    "n": 23289
+  }
+}

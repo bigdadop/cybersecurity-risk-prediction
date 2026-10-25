@@ -1,0 +1,46 @@
+{
+  "selected_model": "xgboost",
+  "dates": {
+    "current": {
+      "date": "2026-10-25",
+      "assets_scored": 240,
+      "open_asset_vulnerabilities": 108425,
+      "distinct_open_cves": 16396,
+      "known_exploited_open": 368,
+      "eligible_cves_scored": 393524,
+      "category_counts": {
+        "Critical": 9,
+        "High": 29,
+        "Medium": 111,
+        "Low": 91
+      },
+      "impact_sources": {
+        "cvss_cna": 53004,
+        "estimated": 41425,
+        "cvss_nvd": 13996
+      },
+      "outcome_known": false
+    },
+    "backtest": {
+      "date": "2026-07-01",
+      "assets_scored": 240,
+      "open_asset_vulnerabilities": 48526,
+      "distinct_open_cves": 10859,
+      "known_exploited_open": 326,
+      "eligible_cves_scored": 343088,
+      "category_counts": {
+        "Critical": 6,
+        "High": 22,
+        "Medium": 102,
+        "Low": 110
+      },
+      "impact_sources": {
+        "estimated": 19647,
+        "cvss_cna": 15480,
+        "cvss_nvd": 13399
+      },
+      "outcome_known": true,
+      "open_cves_listed_in_kev_within_horizon": 1
+    }
+  }
+}

@@ -1,0 +1,773 @@
+asset_id,product
+WS-001,Microsoft Windows 10
+WS-001,Google Chrome
+WS-001,Adobe Acrobat Reader
+WS-002,Microsoft Windows 11
+WS-002,Google Chrome
+WS-002,Adobe Acrobat Reader
+WS-002,Mozilla Firefox
+WS-003,Microsoft Windows 10
+WS-003,Adobe Acrobat Reader
+WS-003,Google Chrome
+WS-003,Mozilla Firefox
+WS-003,Microsoft 365 Apps / Office
+WS-004,Microsoft Windows 10
+WS-004,Adobe Acrobat Reader
+WS-004,Google Chrome
+WS-004,Mozilla Firefox
+WS-004,Microsoft 365 Apps / Office
+WS-005,Microsoft Windows 10
+WS-005,Adobe Acrobat Reader
+WS-005,Microsoft 365 Apps / Office
+WS-005,Google Chrome
+WS-006,Microsoft Windows 11
+WS-006,Mozilla Firefox
+WS-006,Adobe Acrobat Reader
+WS-006,Microsoft 365 Apps / Office
+WS-007,Microsoft Windows 10
+WS-007,Mozilla Firefox
+WS-007,Microsoft 365 Apps / Office
+WS-007,Adobe Acrobat Reader
+WS-007,Google Chrome
+WS-008,Microsoft Windows 10
+WS-008,Google Chrome
+WS-008,Adobe Acrobat Reader
+WS-008,Microsoft 365 Apps / Office
+WS-009,Microsoft Windows 11
+WS-009,Mozilla Firefox
+WS-009,Microsoft 365 Apps / Office
+WS-009,Google Chrome
+WS-009,Adobe Acrobat Reader
+WS-010,Microsoft Windows 11
+WS-010,Microsoft 365 Apps / Office
+WS-010,Google Chrome
+WS-010,Mozilla Firefox
+WS-011,Microsoft Windows 11
+WS-011,Adobe Acrobat Reader
+WS-011,Google Chrome
+WS-011,Mozilla Firefox
+WS-011,Microsoft 365 Apps / Office
+WS-012,Microsoft Windows 11
+WS-012,Microsoft 365 Apps / Office
+WS-012,Adobe Acrobat Reader
+WS-012,Mozilla Firefox
+WS-012,Google Chrome
+WS-013,Microsoft Windows 10
+WS-013,Adobe Acrobat Reader
+WS-013,Google Chrome
+WS-013,Mozilla Firefox
+WS-013,Microsoft 365 Apps / Office
+WS-014,Microsoft Windows 10
+WS-014,Google Chrome
+WS-014,Microsoft 365 Apps / Office
+WS-015,Microsoft Windows 10
+WS-015,Microsoft 365 Apps / Office
+WS-015,Google Chrome
+WS-015,Mozilla Firefox
+WS-015,Adobe Acrobat Reader
+WS-016,Microsoft Windows 11
+WS-016,Google Chrome
+WS-016,Adobe Acrobat Reader
+WS-016,Microsoft 365 Apps / Office
+WS-016,Mozilla Firefox
+WS-017,Microsoft Windows 10
+WS-017,Mozilla Firefox
+WS-017,Google Chrome
+WS-017,Microsoft 365 Apps / Office
+WS-018,Microsoft Windows 11
+WS-018,Mozilla Firefox
+WS-018,Adobe Acrobat Reader
+WS-018,Google Chrome
+WS-019,Microsoft Windows 10
+WS-019,Adobe Acrobat Reader
+WS-019,Google Chrome
+WS-019,Microsoft 365 Apps / Office
+WS-020,Microsoft Windows 11
+WS-020,Google Chrome
+WS-020,Microsoft 365 Apps / Office
+WS-021,Microsoft Windows 10
+WS-021,Adobe Acrobat Reader
+WS-021,Microsoft 365 Apps / Office
+WS-022,Microsoft Windows 11
+WS-022,Microsoft 365 Apps / Office
+WS-022,Mozilla Firefox
+WS-022,Google Chrome
+WS-022,Adobe Acrobat Reader
+WS-023,Microsoft Windows 10
+WS-023,Google Chrome
+WS-023,Microsoft 365 Apps / Office
+WS-023,Mozilla Firefox
+WS-023,Adobe Acrobat Reader
+WS-024,Microsoft Windows 11
+WS-024,Adobe Acrobat Reader
+WS-024,Mozilla Firefox
+WS-024,Google Chrome
+WS-024,Microsoft 365 Apps / Office
+WS-025,Microsoft Windows 10
+WS-025,Adobe Acrobat Reader
+WS-025,Google Chrome
+WS-026,Microsoft Windows 10
+WS-026,Adobe Acrobat Reader
+WS-026,Mozilla Firefox
+WS-026,Microsoft 365 Apps / Office
+WS-026,Google Chrome
+WS-027,Microsoft Windows 10
+WS-027,Mozilla Firefox
+WS-027,Adobe Acrobat Reader
+WS-028,Microsoft Windows 11
+WS-028,Mozilla Firefox
+WS-028,Adobe Acrobat Reader
+WS-028,Microsoft 365 Apps / Office
+WS-028,Google Chrome
+WS-029,Microsoft Windows 10
+WS-029,Adobe Acrobat Reader
+WS-029,Microsoft 365 Apps / Office
+WS-030,Microsoft Windows 11
+WS-030,Mozilla Firefox
+WS-030,Adobe Acrobat Reader
+WS-031,Microsoft Windows 11
+WS-031,Mozilla Firefox
+WS-031,Microsoft 365 Apps / Office
+WS-031,Adobe Acrobat Reader
+WS-031,Google Chrome
+WS-032,Microsoft Windows 10
+WS-032,Google Chrome
+WS-032,Microsoft 365 Apps / Office
+WS-033,Microsoft Windows 11
+WS-033,Adobe Acrobat Reader
+WS-033,Microsoft 365 Apps / Office
+WS-034,Microsoft Windows 11
+WS-034,Google Chrome
+WS-034,Microsoft 365 Apps / Office
+WS-034,Adobe Acrobat Reader
+WS-034,Mozilla Firefox
+WS-035,Microsoft Windows 11
+WS-035,Adobe Acrobat Reader
+WS-035,Microsoft 365 Apps / Office
+WS-036,Microsoft Windows 10
+WS-036,Mozilla Firefox
+WS-036,Adobe Acrobat Reader
+WS-036,Microsoft 365 Apps / Office
+WS-036,Google Chrome
+WS-037,Microsoft Windows 10
+WS-037,Google Chrome
+WS-037,Mozilla Firefox
+WS-038,Microsoft Windows 11
+WS-038,Adobe Acrobat Reader
+WS-038,Google Chrome
+WS-038,Mozilla Firefox
+WS-039,Microsoft Windows 11
+WS-039,Google Chrome
+WS-039,Microsoft 365 Apps / Office
+WS-040,Microsoft Windows 10
+WS-040,Microsoft 365 Apps / Office
+WS-040,Adobe Acrobat Reader
+WS-041,Microsoft Windows 10
+WS-041,Adobe Acrobat Reader
+WS-041,Mozilla Firefox
+WS-041,Microsoft 365 Apps / Office
+WS-041,Google Chrome
+WS-042,Microsoft Windows 11
+WS-042,Mozilla Firefox
+WS-042,Google Chrome
+WS-043,Microsoft Windows 11
+WS-043,Microsoft 365 Apps / Office
+WS-043,Adobe Acrobat Reader
+WS-043,Google Chrome
+WS-044,Microsoft Windows 10
+WS-044,Adobe Acrobat Reader
+WS-044,Microsoft 365 Apps / Office
+WS-044,Mozilla Firefox
+WS-045,Microsoft Windows 11
+WS-045,Microsoft 365 Apps / Office
+WS-045,Adobe Acrobat Reader
+WS-045,Mozilla Firefox
+WS-045,Google Chrome
+WS-046,Microsoft Windows 11
+WS-046,Adobe Acrobat Reader
+WS-046,Mozilla Firefox
+WS-046,Microsoft 365 Apps / Office
+WS-047,Microsoft Windows 10
+WS-047,Google Chrome
+WS-047,Adobe Acrobat Reader
+WS-047,Mozilla Firefox
+WS-047,Microsoft 365 Apps / Office
+WS-048,Microsoft Windows 10
+WS-048,Microsoft 365 Apps / Office
+WS-048,Mozilla Firefox
+WS-048,Adobe Acrobat Reader
+WS-048,Google Chrome
+WS-049,Microsoft Windows 10
+WS-049,Microsoft 365 Apps / Office
+WS-049,Google Chrome
+WS-049,Adobe Acrobat Reader
+WS-050,Microsoft Windows 11
+WS-050,Google Chrome
+WS-050,Microsoft 365 Apps / Office
+WS-050,Adobe Acrobat Reader
+WS-050,Mozilla Firefox
+WS-051,Microsoft Windows 11
+WS-051,Mozilla Firefox
+WS-051,Google Chrome
+WS-051,Microsoft 365 Apps / Office
+WS-052,Microsoft Windows 10
+WS-052,Adobe Acrobat Reader
+WS-052,Mozilla Firefox
+WS-052,Microsoft 365 Apps / Office
+WS-052,Google Chrome
+WS-053,Microsoft Windows 11
+WS-053,Adobe Acrobat Reader
+WS-053,Microsoft 365 Apps / Office
+WS-053,Mozilla Firefox
+WS-054,Microsoft Windows 10
+WS-054,Adobe Acrobat Reader
+WS-054,Microsoft 365 Apps / Office
+WS-055,Microsoft Windows 10
+WS-055,Adobe Acrobat Reader
+WS-055,Microsoft 365 Apps / Office
+WS-055,Google Chrome
+WS-056,Microsoft Windows 11
+WS-056,Microsoft 365 Apps / Office
+WS-056,Adobe Acrobat Reader
+WS-056,Google Chrome
+WS-057,Microsoft Windows 11
+WS-057,Adobe Acrobat Reader
+WS-057,Microsoft 365 Apps / Office
+WS-058,Microsoft Windows 11
+WS-058,Microsoft 365 Apps / Office
+WS-058,Adobe Acrobat Reader
+WS-059,Microsoft Windows 10
+WS-059,Mozilla Firefox
+WS-059,Microsoft 365 Apps / Office
+WS-060,Microsoft Windows 10
+WS-060,Mozilla Firefox
+WS-060,Google Chrome
+WS-060,Microsoft 365 Apps / Office
+WS-060,Adobe Acrobat Reader
+WS-061,Microsoft Windows 11
+WS-061,Microsoft 365 Apps / Office
+WS-061,Mozilla Firefox
+WS-061,Adobe Acrobat Reader
+WS-061,Google Chrome
+WS-062,Microsoft Windows 10
+WS-062,Adobe Acrobat Reader
+WS-062,Mozilla Firefox
+WS-062,Microsoft 365 Apps / Office
+WS-063,Microsoft Windows 11
+WS-063,Adobe Acrobat Reader
+WS-063,Google Chrome
+WS-063,Microsoft 365 Apps / Office
+WS-063,Mozilla Firefox
+WS-064,Microsoft Windows 10
+WS-064,Mozilla Firefox
+WS-064,Microsoft 365 Apps / Office
+WS-064,Google Chrome
+WS-065,Microsoft Windows 10
+WS-065,Mozilla Firefox
+WS-065,Microsoft 365 Apps / Office
+WS-065,Adobe Acrobat Reader
+WS-066,Microsoft Windows 10
+WS-066,Microsoft 365 Apps / Office
+WS-066,Google Chrome
+WS-066,Mozilla Firefox
+WS-067,Microsoft Windows 10
+WS-067,Mozilla Firefox
+WS-067,Microsoft 365 Apps / Office
+WS-067,Adobe Acrobat Reader
+WS-067,Google Chrome
+WS-068,Microsoft Windows 11
+WS-068,Microsoft 365 Apps / Office
+WS-068,Google Chrome
+WS-068,Mozilla Firefox
+WS-068,Adobe Acrobat Reader
+WS-069,Microsoft Windows 11
+WS-069,Adobe Acrobat Reader
+WS-069,Google Chrome
+WS-070,Microsoft Windows 11
+WS-070,Mozilla Firefox
+WS-070,Microsoft 365 Apps / Office
+WS-070,Google Chrome
+WS-070,Adobe Acrobat Reader
+WS-071,Microsoft Windows 11
+WS-071,Google Chrome
+WS-071,Microsoft 365 Apps / Office
+WS-071,Adobe Acrobat Reader
+WS-072,Microsoft Windows 11
+WS-072,Google Chrome
+WS-072,Adobe Acrobat Reader
+WS-072,Microsoft 365 Apps / Office
+WS-073,Microsoft Windows 11
+WS-073,Mozilla Firefox
+WS-073,Microsoft 365 Apps / Office
+WS-073,Google Chrome
+WS-073,Adobe Acrobat Reader
+WS-074,Microsoft Windows 11
+WS-074,Google Chrome
+WS-074,Mozilla Firefox
+WS-075,Microsoft Windows 11
+WS-075,Microsoft 365 Apps / Office
+WS-075,Adobe Acrobat Reader
+WS-075,Google Chrome
+WS-075,Mozilla Firefox
+WS-076,Microsoft Windows 11
+WS-076,Microsoft 365 Apps / Office
+WS-076,Adobe Acrobat Reader
+WS-076,Google Chrome
+WS-077,Microsoft Windows 10
+WS-077,Google Chrome
+WS-077,Mozilla Firefox
+WS-077,Adobe Acrobat Reader
+WS-077,Microsoft 365 Apps / Office
+WS-078,Microsoft Windows 11
+WS-078,Google Chrome
+WS-078,Microsoft 365 Apps / Office
+WS-078,Adobe Acrobat Reader
+WS-078,Mozilla Firefox
+WS-079,Microsoft Windows 10
+WS-079,Mozilla Firefox
+WS-079,Adobe Acrobat Reader
+WS-079,Microsoft 365 Apps / Office
+WS-080,Microsoft Windows 11
+WS-080,Google Chrome
+WS-080,Mozilla Firefox
+WS-081,Microsoft Windows 10
+WS-081,Adobe Acrobat Reader
+WS-081,Google Chrome
+WS-081,Microsoft 365 Apps / Office
+WS-082,Microsoft Windows 11
+WS-082,Microsoft 365 Apps / Office
+WS-082,Mozilla Firefox
+WS-082,Adobe Acrobat Reader
+WS-082,Google Chrome
+WS-083,Microsoft Windows 11
+WS-083,Microsoft 365 Apps / Office
+WS-083,Mozilla Firefox
+WS-083,Adobe Acrobat Reader
+WS-084,Microsoft Windows 11
+WS-084,Mozilla Firefox
+WS-084,Google Chrome
+WS-084,Adobe Acrobat Reader
+WS-085,Microsoft Windows 11
+WS-085,Mozilla Firefox
+WS-085,Microsoft 365 Apps / Office
+WS-086,Microsoft Windows 11
+WS-086,Adobe Acrobat Reader
+WS-086,Microsoft 365 Apps / Office
+WS-087,Microsoft Windows 10
+WS-087,Google Chrome
+WS-087,Microsoft 365 Apps / Office
+WS-087,Adobe Acrobat Reader
+WS-087,Mozilla Firefox
+WS-088,Microsoft Windows 11
+WS-088,Microsoft 365 Apps / Office
+WS-088,Google Chrome
+WS-088,Mozilla Firefox
+WS-088,Adobe Acrobat Reader
+WS-089,Microsoft Windows 10
+WS-089,Google Chrome
+WS-089,Mozilla Firefox
+WS-090,Microsoft Windows 11
+WS-090,Microsoft 365 Apps / Office
+WS-090,Adobe Acrobat Reader
+WS-090,Mozilla Firefox
+WS-091,Microsoft Windows 10
+WS-091,Google Chrome
+WS-091,Mozilla Firefox
+WS-091,Adobe Acrobat Reader
+WS-092,Microsoft Windows 11
+WS-092,Google Chrome
+WS-092,Microsoft 365 Apps / Office
+WS-092,Adobe Acrobat Reader
+WS-092,Mozilla Firefox
+WS-093,Microsoft Windows 11
+WS-093,Adobe Acrobat Reader
+WS-093,Microsoft 365 Apps / Office
+WS-093,Mozilla Firefox
+WS-093,Google Chrome
+WS-094,Microsoft Windows 10
+WS-094,Google Chrome
+WS-094,Adobe Acrobat Reader
+WS-094,Microsoft 365 Apps / Office
+WS-095,Microsoft Windows 11
+WS-095,Mozilla Firefox
+WS-095,Google Chrome
+WS-095,Microsoft 365 Apps / Office
+WS-095,Adobe Acrobat Reader
+WS-096,Microsoft Windows 10
+WS-096,Microsoft 365 Apps / Office
+WS-096,Adobe Acrobat Reader
+WS-097,Microsoft Windows 10
+WS-097,Mozilla Firefox
+WS-097,Microsoft 365 Apps / Office
+WS-097,Google Chrome
+WS-098,Microsoft Windows 11
+WS-098,Microsoft 365 Apps / Office
+WS-098,Adobe Acrobat Reader
+WS-098,Mozilla Firefox
+WS-098,Google Chrome
+WS-099,Microsoft Windows 11
+WS-099,Google Chrome
+WS-099,Adobe Acrobat Reader
+WS-099,Mozilla Firefox
+WS-099,Microsoft 365 Apps / Office
+WS-100,Microsoft Windows 11
+WS-100,Google Chrome
+WS-100,Mozilla Firefox
+WS-100,Adobe Acrobat Reader
+WS-100,Microsoft 365 Apps / Office
+WS-101,Microsoft Windows 10
+WS-101,Mozilla Firefox
+WS-101,Google Chrome
+WS-102,Microsoft Windows 11
+WS-102,Microsoft 365 Apps / Office
+WS-102,Mozilla Firefox
+WS-103,Microsoft Windows 10
+WS-103,Microsoft 365 Apps / Office
+WS-103,Google Chrome
+WS-103,Mozilla Firefox
+WS-104,Microsoft Windows 11
+WS-104,Microsoft 365 Apps / Office
+WS-104,Google Chrome
+WS-104,Mozilla Firefox
+WS-105,Microsoft Windows 11
+WS-105,Mozilla Firefox
+WS-105,Google Chrome
+WS-106,Microsoft Windows 11
+WS-106,Mozilla Firefox
+WS-106,Google Chrome
+WS-107,Microsoft Windows 11
+WS-107,Adobe Acrobat Reader
+WS-107,Mozilla Firefox
+WS-107,Microsoft 365 Apps / Office
+WS-107,Google Chrome
+WS-108,Microsoft Windows 11
+WS-108,Microsoft 365 Apps / Office
+WS-108,Mozilla Firefox
+WS-108,Google Chrome
+WS-109,Microsoft Windows 11
+WS-109,Microsoft 365 Apps / Office
+WS-109,Google Chrome
+WS-110,Microsoft Windows 11
+WS-110,Google Chrome
+WS-110,Mozilla Firefox
+WS-110,Adobe Acrobat Reader
+WS-110,Microsoft 365 Apps / Office
+WS-111,Microsoft Windows 10
+WS-111,Mozilla Firefox
+WS-111,Google Chrome
+WS-112,Microsoft Windows 11
+WS-112,Microsoft 365 Apps / Office
+WS-112,Google Chrome
+WS-113,Microsoft Windows 10
+WS-113,Google Chrome
+WS-113,Adobe Acrobat Reader
+WS-113,Mozilla Firefox
+WS-114,Microsoft Windows 10
+WS-114,Microsoft 365 Apps / Office
+WS-114,Google Chrome
+WS-114,Mozilla Firefox
+WS-114,Adobe Acrobat Reader
+WS-115,Microsoft Windows 10
+WS-115,Mozilla Firefox
+WS-115,Google Chrome
+WS-115,Microsoft 365 Apps / Office
+WS-116,Microsoft Windows 10
+WS-116,Microsoft 365 Apps / Office
+WS-116,Google Chrome
+WS-116,Mozilla Firefox
+WS-116,Adobe Acrobat Reader
+WS-117,Microsoft Windows 11
+WS-117,Adobe Acrobat Reader
+WS-117,Google Chrome
+WS-117,Microsoft 365 Apps / Office
+WS-117,Mozilla Firefox
+WS-118,Microsoft Windows 10
+WS-118,Adobe Acrobat Reader
+WS-118,Google Chrome
+WS-118,Mozilla Firefox
+WS-119,Microsoft Windows 10
+WS-119,Adobe Acrobat Reader
+WS-119,Microsoft 365 Apps / Office
+WS-120,Microsoft Windows 11
+WS-120,Google Chrome
+WS-120,Adobe Acrobat Reader
+WS-120,Mozilla Firefox
+WS-121,Microsoft Windows 10
+WS-121,Mozilla Firefox
+WS-121,Microsoft 365 Apps / Office
+WS-121,Google Chrome
+WS-121,Adobe Acrobat Reader
+WEB-001,Linux kernel
+WEB-001,nginx
+WEB-001,Apache HTTP Server
+WEB-001,OpenSSL
+WEB-001,OpenSSH
+WEB-002,Linux kernel
+WEB-002,OpenSSL
+WEB-002,Apache HTTP Server
+WEB-002,nginx
+WEB-003,Linux kernel
+WEB-003,nginx
+WEB-003,PHP
+WEB-003,OpenSSH
+WEB-003,Apache HTTP Server
+WEB-004,Linux kernel
+WEB-004,OpenSSL
+WEB-004,PHP
+WEB-004,OpenSSH
+WEB-005,Linux kernel
+WEB-005,OpenSSL
+WEB-005,OpenSSH
+WEB-005,PHP
+WEB-005,nginx
+WEB-006,Linux kernel
+WEB-006,OpenSSH
+WEB-006,Apache HTTP Server
+WEB-006,OpenSSL
+WEB-006,PHP
+WEB-007,Linux kernel
+WEB-007,nginx
+WEB-007,OpenSSH
+WEB-007,Apache HTTP Server
+WEB-008,Linux kernel
+WEB-008,OpenSSH
+WEB-008,Apache HTTP Server
+WEB-008,nginx
+WEB-009,Linux kernel
+WEB-009,Apache HTTP Server
+WEB-009,OpenSSH
+WEB-009,OpenSSL
+WEB-009,PHP
+WEB-010,Linux kernel
+WEB-010,OpenSSL
+WEB-010,nginx
+WEB-010,Apache HTTP Server
+WEB-011,Linux kernel
+WEB-011,OpenSSL
+WEB-011,nginx
+WEB-011,PHP
+WEB-012,Linux kernel
+WEB-012,PHP
+WEB-012,OpenSSH
+WEB-012,OpenSSL
+WEB-013,Linux kernel
+WEB-013,nginx
+WEB-013,OpenSSH
+WEB-013,Apache HTTP Server
+WEB-014,Linux kernel
+WEB-014,OpenSSL
+WEB-014,Apache HTTP Server
+WEB-014,nginx
+WEB-015,Linux kernel
+WEB-015,PHP
+WEB-015,nginx
+WEB-015,OpenSSH
+WEB-015,OpenSSL
+WEB-016,Linux kernel
+WEB-016,OpenSSL
+WEB-016,nginx
+WEB-016,Apache HTTP Server
+WEB-016,PHP
+WEB-017,Linux kernel
+WEB-017,PHP
+WEB-017,OpenSSL
+WEB-017,nginx
+WEB-017,Apache HTTP Server
+WEB-018,Linux kernel
+WEB-018,OpenSSL
+WEB-018,Apache HTTP Server
+WEB-018,PHP
+WEB-018,nginx
+WEB-019,Linux kernel
+WEB-019,nginx
+WEB-019,OpenSSL
+WEB-019,OpenSSH
+APP-001,Microsoft Windows Server 2019
+APP-001,Apache Tomcat
+APP-002,Linux kernel
+APP-002,OpenSSL
+APP-002,Atlassian Confluence
+APP-003,Linux kernel
+APP-003,OpenSSL
+APP-003,Apache Tomcat
+APP-003,Oracle WebLogic Server
+APP-004,Linux kernel
+APP-004,Atlassian Confluence
+APP-004,Apache Tomcat
+APP-004,OpenSSL
+APP-005,Microsoft Windows Server 2022
+APP-005,Atlassian Confluence
+APP-005,Apache Tomcat
+APP-006,Microsoft Windows Server 2022
+APP-006,OpenSSL
+APP-006,Microsoft SharePoint Server
+APP-007,Microsoft Windows Server 2022
+APP-007,Atlassian Confluence
+APP-008,Microsoft Windows Server 2019
+APP-008,Apache Tomcat
+APP-008,Oracle WebLogic Server
+APP-008,OpenSSL
+APP-009,Microsoft Windows Server 2019
+APP-009,Atlassian Confluence
+APP-009,OpenSSL
+APP-009,Oracle WebLogic Server
+APP-010,Microsoft Windows Server 2019
+APP-010,Apache Tomcat
+APP-010,OpenSSL
+APP-011,Linux kernel
+APP-011,Microsoft SharePoint Server
+APP-011,Atlassian Confluence
+APP-011,Oracle WebLogic Server
+APP-012,Microsoft Windows Server 2022
+APP-012,Microsoft SharePoint Server
+APP-012,Oracle WebLogic Server
+APP-012,Atlassian Confluence
+APP-013,Microsoft Windows Server 2022
+APP-013,OpenSSL
+APP-013,Apache Tomcat
+APP-013,Oracle WebLogic Server
+APP-014,Linux kernel
+APP-014,Microsoft SharePoint Server
+APP-014,Oracle WebLogic Server
+APP-014,Apache Tomcat
+APP-015,Microsoft Windows Server 2022
+APP-015,Apache Tomcat
+APP-016,Microsoft Windows Server 2022
+APP-016,Apache Tomcat
+APP-017,Linux kernel
+APP-017,OpenSSL
+APP-017,Microsoft SharePoint Server
+APP-017,Atlassian Confluence
+APP-018,Microsoft Windows Server 2019
+APP-018,Oracle WebLogic Server
+APP-018,Microsoft SharePoint Server
+APP-018,Apache Tomcat
+APP-019,Microsoft Windows Server 2019
+APP-019,Atlassian Confluence
+DB-001,Microsoft Windows Server 2019
+DB-001,PostgreSQL
+DB-002,Microsoft Windows Server 2022
+DB-002,MySQL
+DB-003,Microsoft Windows Server 2022
+DB-003,PostgreSQL
+DB-004,Microsoft Windows Server 2022
+DB-004,Microsoft SQL Server
+DB-005,Microsoft Windows Server 2022
+DB-005,MySQL
+DB-006,Microsoft Windows Server 2019
+DB-006,MySQL
+DB-007,Linux kernel
+DB-007,Microsoft SQL Server
+DB-008,Microsoft Windows Server 2019
+DB-008,PostgreSQL
+DB-009,Microsoft Windows Server 2019
+DB-009,Microsoft SQL Server
+DB-010,Microsoft Windows Server 2022
+DB-010,Microsoft SQL Server
+DB-011,Linux kernel
+DB-011,PostgreSQL
+DB-012,Linux kernel
+DB-012,Microsoft SQL Server
+DB-013,Linux kernel
+DB-013,MySQL
+DB-014,Linux kernel
+DB-014,Microsoft SQL Server
+DC-001,Microsoft Windows Server 2019
+DC-002,Microsoft Windows Server 2019
+DC-003,Microsoft Windows Server 2019
+DC-004,Microsoft Windows Server 2019
+DC-005,Microsoft Windows Server 2022
+FS-001,Microsoft Windows Server 2019
+FS-002,Microsoft Windows Server 2019
+FS-003,Microsoft Windows Server 2022
+FS-004,Microsoft Windows Server 2019
+FS-005,Microsoft Windows Server 2019
+FS-006,Microsoft Windows Server 2022
+FS-007,Microsoft Windows Server 2019
+MAIL-001,Microsoft Windows Server 2019
+MAIL-001,Microsoft Exchange Server
+MAIL-002,Microsoft Windows Server 2022
+MAIL-002,Microsoft Exchange Server
+MAIL-003,Microsoft Windows Server 2019
+MAIL-003,Microsoft Exchange Server
+MAIL-004,Microsoft Windows Server 2019
+MAIL-004,Microsoft Exchange Server
+MAIL-005,Microsoft Windows Server 2019
+MAIL-005,Microsoft Exchange Server
+MFT-001,Microsoft Windows Server 2019
+MFT-001,Progress MOVEit Transfer
+MFT-002,Microsoft Windows Server 2022
+MFT-002,Progress MOVEit Transfer
+VPN-001,Fortinet FortiOS
+VPN-002,Fortinet FortiOS
+VPN-003,Citrix NetScaler ADC
+VPN-004,Citrix NetScaler ADC
+VPN-005,Palo Alto Networks PAN-OS
+VPN-006,Citrix NetScaler ADC
+VPN-007,Palo Alto Networks PAN-OS
+NET-001,Cisco IOS XE
+NET-002,Cisco IOS XE
+NET-003,Cisco IOS XE
+NET-004,Cisco IOS XE
+NET-005,Cisco IOS XE
+NET-006,Cisco IOS XE
+NET-007,Cisco IOS XE
+NET-008,Cisco IOS XE
+NET-009,Cisco IOS XE
+NET-010,Cisco IOS XE
+NET-011,Cisco IOS XE
+NET-012,Cisco IOS XE
+NET-013,Cisco IOS XE
+NET-014,Cisco IOS XE
+HV-001,VMware ESXi
+HV-002,VMware ESXi
+HV-003,VMware ESXi
+HV-004,VMware ESXi
+HV-005,VMware ESXi
+HV-006,VMware ESXi
+HV-007,VMware ESXi
+HV-008,VMware ESXi
+HV-009,VMware ESXi
+HV-010,VMware ESXi
+HV-011,VMware ESXi
+HV-012,VMware ESXi
+VC-001,VMware vCenter Server
+VC-002,VMware vCenter Server
+VC-003,VMware vCenter Server
+VC-004,VMware vCenter Server
+VC-005,VMware vCenter Server
+DEV-001,Linux kernel
+DEV-001,GitLab
+DEV-001,OpenSSH
+DEV-001,Jenkins
+DEV-002,Linux kernel
+DEV-002,GitLab
+DEV-002,Jenkins
+DEV-002,OpenSSH
+DEV-003,Linux kernel
+DEV-003,Jenkins
+DEV-003,OpenSSH
+DEV-004,Linux kernel
+DEV-004,GitLab
+DEV-004,Jenkins
+DEV-005,Linux kernel
+DEV-005,Jenkins
+DEV-005,GitLab
+DEV-006,Linux kernel
+DEV-006,Jenkins
+DEV-006,GitLab
+DEV-006,OpenSSH
+DEV-007,Linux kernel
+DEV-007,Jenkins
+DEV-007,OpenSSH
+DEV-008,Linux kernel
+DEV-008,GitLab
+DEV-008,Jenkins
+DEV-008,OpenSSH
+DEV-009,Linux kernel
+DEV-009,GitLab
+DEV-009,OpenSSH
+DEV-010,Linux kernel
+DEV-010,OpenSSH
+DEV-010,GitLab
+DEV-010,Jenkins

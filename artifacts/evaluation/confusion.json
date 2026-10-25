@@ -1,0 +1,79 @@
+{
+  "alert_budget_per_cutoff": 100,
+  "by_method": {
+    "cvss_ranking": {
+      "tp": 0,
+      "fp": 700,
+      "fn": 211,
+      "tn": 2080563
+    },
+    "epss_ranking": {
+      "tp": 7,
+      "fp": 693,
+      "fn": 204,
+      "tn": 2080570
+    },
+    "logistic_regression": {
+      "tp": 3,
+      "fp": 697,
+      "fn": 208,
+      "tn": 2080566
+    },
+    "random_forest": {
+      "tp": 13,
+      "fp": 687,
+      "fn": 198,
+      "tn": 2080576
+    },
+    "xgboost": {
+      "tp": 13,
+      "fp": 687,
+      "fn": 198,
+      "tn": 2080576
+    },
+    "selected_calibrated": {
+      "tp": 13,
+      "fp": 687,
+      "fn": 198,
+      "tn": 2080576
+    },
+    "refit_train_validation": {
+      "tp": 19,
+      "fp": 681,
+      "fn": 192,
+      "tn": 2080582
+    },
+    "sensitivity_without_kev_buildout": {
+      "tp": 15,
+      "fp": 685,
+      "fn": 196,
+      "tn": 2080578
+    },
+    "ablation_without_epss": {
+      "tp": 8,
+      "fp": 692,
+      "fn": 203,
+      "tn": 2080571
+    },
+    "ablation_without_threat_history": {
+      "tp": 10,
+      "fp": 690,
+      "fn": 201,
+      "tn": 2080573
+    },
+    "ablation_without_exploit_db": {
+      "tp": 13,
+      "fp": 687,
+      "fn": 198,
+      "tn": 2080576
+    }
+  },
+  "selected_at_validation_f1_threshold": {
+    "threshold": 0.16639968752861023,
+    "validation_f1": 0.0784313725490196,
+    "tp": 9,
+    "fp": 406,
+    "fn": 202,
+    "tn": 2080857
+  }
+}

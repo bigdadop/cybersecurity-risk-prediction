@@ -1,0 +1,23 @@
+{
+  "data": "semi-synthetic: real KEV outcomes, simulated asset inventory and patching",
+  "asset_quarters": 1450,
+  "asset_quarters_hit": 38,
+  "distinct_cves_causing_hits": 8,
+  "methods": {
+    "model_likelihood": {
+      "roc_auc": 0.8443976442522737,
+      "pr_auc": 0.14225087384550325,
+      "mean_precision_at_25": 0.06285714285714286
+    },
+    "max_cvss": {
+      "roc_auc": 0.7270202773222006,
+      "pr_auc": 0.05150874577134874,
+      "mean_precision_at_25": 0.039073952161509766
+    },
+    "open_cve_count": {
+      "roc_auc": 0.8348553749813628,
+      "pr_auc": 0.10183428421719974,
+      "mean_precision_at_25": 0.06857142857142857
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "model": {
+    "type": "xgboost",
+    "params": {
+      "learning_rate": 0.05,
+      "max_depth": 6
+    }
+  },
+  "naive_pipeline_test": {
+    "pr_auc": 0.0028953869242260943,
+    "roc_auc": 0.8898484463133354
+  },
+  "time_gated_pipeline_test": {
+    "pr_auc": 0.004368187628970756,
+    "roc_auc": 0.8903049750644372
+  },
+  "share_of_rows_with_different_features": {
+    "2025-01-01": {
+      "cvss3_source": {
+        "all_rows": 0.0344,
+        "positives": 0.2
+      },
+      "vendor": {
+        "all_rows": 0.062,
+        "positives": 0.2333
+      },
+      "nvd_analysed": {
+        "all_rows": 0.0559,
+        "positives": 0.2333
+      }
+    },
+    "2025-04-01": {
+      "cvss3_source": {
+        "all_rows": 0.0238,
+        "positives": 0.2917
+      },
+      "vendor": {
+        "all_rows": 0.0549,
+        "positives": 0.375
+      },
+      "nvd_analysed": {
+        "all_rows": 0.0491,
+        "positives": 0.375
+      }
+    },
+    "2025-07-01": {
+      "cvss3_source": {
+        "all_rows": 0.025,
+        "positives": 0.1364
+      },
+      "vendor": {
+        "all_rows": 0.042,
+        "positives": 0.3636
+      },
+      "nvd_analysed": {
+        "all_rows": 0.0364,
+        "positives": 0.3636
+      }
+    },
+    "2025-10-01": {
+      "cvss3_source": {
+        "all_rows": 0.0211,
+        "positives": 0.1471
+      },
+      "vendor": {
+        "all_rows": 0.0286,
+        "positives": 0.2941
+      },
+      "nvd_analysed": {
+        "all_rows": 0.0232,
+        "positives": 0.2941
+      }
+    },
+    "2026-01-01": {
+      "cvss3_source": {
+        "all_rows": 0.009,
+        "positives": 0.1892
+      },
+      "vendor": {
+        "all_rows": 0.0144,
+        "positives": 0.2432
+      },
+      "nvd_analysed": {
+        "all_rows": 0.0092,
+        "positives": 0.2432
+      }
+    },
+    "2026-04-01": {
+      "cvss3_source": {
+        "all_rows": 0.0059,
+        "positives": 0.0323
+      },
+      "vendor": {
+        "all_rows": 0.0094,
+        "positives": 0.0645
+      },
+      "nvd_analysed": {
+        "all_rows": 0.0045,
+        "positives": 0.0645
+      }
+    },
+    "2026-07-01": {
+      "cvss3_source": {
+        "all_rows": 0.005,
+        "positives": 0.1515
+      },
+      "vendor": {
+        "all_rows": 0.0092,
+        "positives": 0.2424
+      },
+      "nvd_analysed": {
+        "all_rows": 0.0045,
+        "positives": 0.2424
+      }
+    }
+  },
+  "note": "Same model configuration, same test CVEs and labels. The naive pipeline uses today's NVD snapshot for every field, so its numbers (higher or lower) could not have been achieved on the cutoff dates."
+}

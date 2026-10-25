@@ -1,0 +1,62 @@
+{
+  "model_type": "xgboost",
+  "params": {
+    "learning_rate": 0.05,
+    "max_depth": 6
+  },
+  "validation": {
+    "pr_auc": 0.021683866024591093,
+    "roc_auc": 0.9316885111661237,
+    "log_loss": 0.0007537966585038928,
+    "model_type": "xgboost",
+    "params": {
+      "learning_rate": 0.05,
+      "max_depth": 6
+    },
+    "seconds": 7.2
+  },
+  "features": [
+    "cvss3_base",
+    "cvss3_exploitability",
+    "cvss3_impact",
+    "cvss2_base",
+    "epss_score",
+    "epss_percentile",
+    "epss_change_30d",
+    "age_days",
+    "n_products",
+    "exploitdb_count",
+    "days_since_first_exploit",
+    "kev_vendor_prior_count",
+    "kev_product_prior_count",
+    "kev_cna_prior_count",
+    "nvd_analysed",
+    "exploitdb_has_exploit",
+    "affects_os",
+    "affects_application",
+    "affects_hardware",
+    "kw_remote_code_execution",
+    "kw_command_injection",
+    "kw_authentication_bypass",
+    "kw_sql_injection",
+    "kw_deserialization",
+    "kw_path_traversal",
+    "kw_privilege_escalation",
+    "kw_memory_corruption",
+    "kw_cross_site_scripting",
+    "kw_denial_of_service",
+    "kw_zero_day_language",
+    "cvss3_source",
+    "attack_vector",
+    "attack_complexity",
+    "privileges_required",
+    "user_interaction",
+    "scope",
+    "confidentiality_impact",
+    "integrity_impact",
+    "availability_impact",
+    "cwe",
+    "cna",
+    "vendor"
+  ]
+}

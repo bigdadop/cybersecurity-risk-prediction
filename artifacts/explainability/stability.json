@@ -1,0 +1,100 @@
+{
+  "cutoffs": [
+    "2025-01-01",
+    "2025-04-01",
+    "2025-07-01",
+    "2025-10-01",
+    "2026-01-01",
+    "2026-04-01",
+    "2026-07-01"
+  ],
+  "mean_pairwise_spearman": 0.9961259603103864,
+  "min_pairwise_spearman": 0.9928692974637389,
+  "mean_top10_overlap": 0.9476190476190474,
+  "top_features_by_cutoff": {
+    "2025-01-01": [
+      "epss_score",
+      "age_days",
+      "kev_cna_prior_count",
+      "kev_product_prior_count",
+      "kev_vendor_prior_count",
+      "epss_percentile",
+      "cwe",
+      "cvss2_base",
+      "days_since_first_exploit",
+      "cvss3_base"
+    ],
+    "2025-04-01": [
+      "epss_score",
+      "age_days",
+      "kev_cna_prior_count",
+      "kev_product_prior_count",
+      "epss_percentile",
+      "kev_vendor_prior_count",
+      "cwe",
+      "cvss2_base",
+      "cvss3_base",
+      "affects_os"
+    ],
+    "2025-07-01": [
+      "epss_score",
+      "age_days",
+      "kev_cna_prior_count",
+      "kev_product_prior_count",
+      "epss_percentile",
+      "cwe",
+      "kev_vendor_prior_count",
+      "cvss2_base",
+      "days_since_first_exploit",
+      "cvss3_base"
+    ],
+    "2025-10-01": [
+      "epss_score",
+      "age_days",
+      "kev_cna_prior_count",
+      "kev_product_prior_count",
+      "epss_percentile",
+      "kev_vendor_prior_count",
+      "cwe",
+      "cvss2_base",
+      "cvss3_base",
+      "days_since_first_exploit"
+    ],
+    "2026-01-01": [
+      "epss_score",
+      "age_days",
+      "kev_cna_prior_count",
+      "kev_product_prior_count",
+      "epss_percentile",
+      "cwe",
+      "kev_vendor_prior_count",
+      "cvss2_base",
+      "cvss3_base",
+      "days_since_first_exploit"
+    ],
+    "2026-04-01": [
+      "epss_score",
+      "age_days",
+      "kev_cna_prior_count",
+      "kev_product_prior_count",
+      "epss_percentile",
+      "kev_vendor_prior_count",
+      "cwe",
+      "cvss2_base",
+      "cvss3_base",
+      "days_since_first_exploit"
+    ],
+    "2026-07-01": [
+      "age_days",
+      "kev_product_prior_count",
+      "epss_score",
+      "kev_cna_prior_count",
+      "epss_percentile",
+      "kev_vendor_prior_count",
+      "cwe",
+      "cvss2_base",
+      "cvss3_base",
+      "cna"
+    ]
+  }
+}

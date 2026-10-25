@@ -1,0 +1,23 @@
+{
+  "reanalysis_v3_old_cves": {
+    "description": "CVEs published before 2016-01-01 that have an NVD CVSS v3 score today which NVD's first analysis did not add (so it was added later at an unknown date)",
+    "kev_cves": 198,
+    "kev_share_with_later_v3": 0.7222,
+    "non_kev_cves": 73310,
+    "non_kev_share_with_later_v3": 0.0111
+  },
+  "analysis_after_kev_listing": {
+    "description": "KEV CVEs whose first NVD analysis happened after CISA added them to KEV",
+    "kev_cves_with_analysis_event": 1564,
+    "analysed_after_listing": 437,
+    "share_by_listing_year": {
+      "2021": 0.0229,
+      "2022": 0.1191,
+      "2023": 0.4341,
+      "2024": 0.5028,
+      "2025": 0.5823,
+      "2026": 0.2918
+    }
+  },
+  "how_the_pipeline_handles_it": "NVD CVSS v3 is used only if NVD's Initial Analysis (before the cutoff) added it; NVD CVSS v2, CWE and product data only from the Initial Analysis date (or, for CVEs published before the history window, from publication). CNA scores are used from publication. Fields NVD copies from KEV are never features."
+}

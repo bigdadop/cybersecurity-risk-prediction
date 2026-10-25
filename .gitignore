@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments (run.sh / run.ps1 create .venv on each computer)
+.venv/
+venv/
+
+# Local settings and secrets (copy .env.example to .env)
+.env
+
+# Launcher runtime files (lock file and logs)
+.run/
+*.log
+
+# Public data and large intermediate files: downloaded or re-created by the pipeline
+# (see data/README.md). Committed on purpose: the saved results in artifacts/, the
+# synthetic inventory in data/synthetic/ and data/processed/dataset_summary.json, so a
+# fresh copy of the repository can show the dashboard without the 40-minute rebuild.
+data/raw/*
+data/interim/*
+data/processed/*
+!data/processed/dataset_summary.json
+!data/*/.gitkeep
+
+# Editors / operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

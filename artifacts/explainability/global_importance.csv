@@ -1,0 +1,147 @@
+column,feature,source_feature,mean_abs_shap
+num__epss_score,epss_score,epss_score,0.615688
+cnt__age_days,age_days,age_days,0.5970921
+cnt__kev_cna_prior_count,kev_cna_prior_count,kev_cna_prior_count,0.5135592
+cnt__kev_product_prior_count,kev_product_prior_count,kev_product_prior_count,0.46804
+num__epss_percentile,epss_percentile,epss_percentile,0.35628763
+cnt__kev_vendor_prior_count,kev_vendor_prior_count,kev_vendor_prior_count,0.33340564
+num__cvss2_base,cvss2_base,cvss2_base,0.24955133
+num__cvss3_base,cvss3_base,cvss3_base,0.19421463
+cnt__days_since_first_exploit,days_since_first_exploit,days_since_first_exploit,0.17788213
+bin__affects_os,affects_os,affects_os,0.16012894
+bin__affects_application,affects_application,affects_application,0.13063663
+cnt__n_products,n_products,n_products,0.12772387
+cat__vendor_infrequent_sklearn,vendor = other (infrequent),vendor,0.123952344
+cat__cwe_infrequent_sklearn,cwe = other (infrequent),cwe,0.11200064
+bin__kw_authentication_bypass,kw_authentication_bypass,kw_authentication_bypass,0.111800626
+cat__cwe_unknown,cwe = unknown,cwe,0.10630121
+cat__cna_Microsoft Corporation,cna = Microsoft Corporation,cna,0.09365758
+num__epss_change_30d,epss_change_30d,epss_change_30d,0.09251389
+bin__kw_zero_day_language,kw_zero_day_language,kw_zero_day_language,0.08759899
+cat__cna_infrequent_sklearn,cna = other (infrequent),cna,0.08622293
+bin__kw_denial_of_service,kw_denial_of_service,kw_denial_of_service,0.082709156
+cnt__exploitdb_count,exploitdb_count,exploitdb_count,0.07697299
+cat__cwe_CWE-22,cwe = CWE-22,cwe,0.07005084
+num__missingindicator_cvss2_base,cvss2_base is missing,cvss2_base,0.069907114
+num__cvss3_exploitability,cvss3_exploitability,cvss3_exploitability,0.066729404
+cat__cwe_CWE-264,cwe = CWE-264,cwe,0.059551194
+cat__cwe_CWE-20,cwe = CWE-20,cwe,0.057468943
+num__cvss3_impact,cvss3_impact,cvss3_impact,0.056808658
+bin__kw_memory_corruption,kw_memory_corruption,kw_memory_corruption,0.054529317
+cat__cwe_CWE-787,cwe = CWE-787,cwe,0.053884335
+num__missingindicator_epss_change_30d,epss_change_30d is missing,epss_change_30d,0.05150385
+cat__confidentiality_impact_high,confidentiality_impact = high,confidentiality_impact,0.05018705
+cat__privileges_required_low,privileges_required = low,privileges_required,0.04919937
+bin__kw_privilege_escalation,kw_privilege_escalation,kw_privilege_escalation,0.048825704
+"cat__cna_Cisco Systems, Inc.","cna = Cisco Systems, Inc.",cna,0.04617666
+num__missingindicator_epss_score,epss_score is missing,epss_score,0.045164414
+cat__integrity_impact_none,integrity_impact = none,integrity_impact,0.04410735
+cat__cwe_CWE-416,cwe = CWE-416,cwe,0.042040456
+cat__attack_vector_local,attack_vector = local,attack_vector,0.03738721
+cat__cwe_CWE-119,cwe = CWE-119,cwe,0.034849912
+cat__availability_impact_none,availability_impact = none,availability_impact,0.029259123
+cat__vendor_oracle,vendor = oracle,vendor,0.026968846
+bin__kw_command_injection,kw_command_injection,kw_command_injection,0.02608323
+cat__user_interaction_none,user_interaction = none,user_interaction,0.024214834
+cat__privileges_required_none,privileges_required = none,privileges_required,0.02236154
+bin__kw_remote_code_execution,kw_remote_code_execution,kw_remote_code_execution,0.022181295
+cat__cwe_CWE-78,cwe = CWE-78,cwe,0.021804988
+cat__vendor_cisco,vendor = cisco,vendor,0.021080067
+cat__integrity_impact_high,integrity_impact = high,integrity_impact,0.019990584
+cat__user_interaction_required,user_interaction = required,user_interaction,0.01858778
+cat__cwe_CWE-352,cwe = CWE-352,cwe,0.017636688
+cat__cvss3_source_cna,cvss3_source = cna,cvss3_source,0.017430801
+cat__cwe_CWE-120,cwe = CWE-120,cwe,0.017098377
+cat__vendor_linux,vendor = linux,vendor,0.016867543
+bin__kw_sql_injection,kw_sql_injection,kw_sql_injection,0.016860334
+cat__integrity_impact_low,integrity_impact = low,integrity_impact,0.01640627
+cat__vendor_apple,vendor = apple,vendor,0.016190989
+cat__cwe_CWE-94,cwe = CWE-94,cwe,0.015949333
+cat__vendor_adobe,vendor = adobe,vendor,0.015867842
+bin__kw_cross_site_scripting,kw_cross_site_scripting,kw_cross_site_scripting,0.0146665685
+cat__cwe_CWE-190,cwe = CWE-190,cwe,0.014128133
+cat__cna_Android (associated with Google Inc. or Open Handset Alliance),cna = Android (associated with Google Inc. or Open Handset Alliance),cna,0.013760414
+cat__cna_MITRE,cna = MITRE,cna,0.012807934
+cat__cna_IBM Corporation,cna = IBM Corporation,cna,0.012535955
+cat__vendor_unknown,vendor = unknown,vendor,0.012265832
+cat__vendor_ibm,vendor = ibm,vendor,0.011783688
+"cat__cna_Red Hat, Inc.","cna = Red Hat, Inc.",cna,0.011346001
+cat__cvss3_source_nvd,cvss3_source = nvd,cvss3_source,0.011119825
+bin__affects_hardware,affects_hardware,affects_hardware,0.010646242
+cat__vendor_mozilla,vendor = mozilla,vendor,0.010566783
+cat__vendor_jenkins,vendor = jenkins,vendor,0.010002772
+num__missingindicator_cvss3_base,cvss3_base is missing,cvss3_base,0.009631073
+cat__attack_complexity_low,attack_complexity = low,attack_complexity,0.007217265
+num__missingindicator_epss_percentile,epss_percentile is missing,epss_percentile,0.006841494
+cat__confidentiality_impact_none,confidentiality_impact = none,confidentiality_impact,0.006592172
+cat__scope_unchanged,scope = unchanged,scope,0.0065210895
+cat__cwe_CWE-89,cwe = CWE-89,cwe,0.006377816
+bin__kw_path_traversal,kw_path_traversal,kw_path_traversal,0.0063492893
+cat__cna_Oracle,cna = Oracle,cna,0.0063028876
+cat__attack_vector_network,attack_vector = network,attack_vector,0.006274979
+"cat__cna_GitHub, Inc.","cna = GitHub, Inc.",cna,0.0062610293
+cat__availability_impact_high,availability_impact = high,availability_impact,0.006258357
+cat__cna_Chrome,cna = Chrome,cna,0.0061594965
+cat__attack_complexity_high,attack_complexity = high,attack_complexity,0.0058620404
+cat__cna_Adobe Systems Incorporated,cna = Adobe Systems Incorporated,cna,0.0056328955
+cat__vendor_sap,vendor = sap,vendor,0.0054509486
+cnt__missingindicator_days_since_first_exploit,days_since_first_exploit is missing,days_since_first_exploit,0.0054446477
+"cat__cna_Qualcomm, Inc.","cna = Qualcomm, Inc.",cna,0.005407061
+cat__cna_Zero Day Initiative,cna = Zero Day Initiative,cna,0.0047622146
+cat__cwe_CWE-399,cwe = CWE-399,cwe,0.004166481
+cat__vendor_microsoft,vendor = microsoft,vendor,0.0038506936
+cat__vendor_apache,vendor = apache,vendor,0.0037835725
+bin__kw_deserialization,kw_deserialization,kw_deserialization,0.0036978126
+cat__confidentiality_impact_low,confidentiality_impact = low,confidentiality_impact,0.003471533
+cat__cwe_CWE-287,cwe = CWE-287,cwe,0.003338423
+cat__vendor_google,vendor = google,vendor,0.0033013655
+cat__cwe_CWE-200,cwe = CWE-200,cwe,0.003166923
+cat__cna_CERT/CC,cna = CERT/CC,cna,0.0031396432
+cat__privileges_required_high,privileges_required = high,privileges_required,0.0030564952
+cat__scope_changed,scope = changed,scope,0.002559398
+num__missingindicator_cvss3_impact,cvss3_impact is missing,cvss3_impact,0.0022834807
+cat__availability_impact_low,availability_impact = low,availability_impact,0.0020679848
+cat__cna_Apple Inc.,cna = Apple Inc.,cna,0.0018501753
+num__missingindicator_cvss3_exploitability,cvss3_exploitability is missing,cvss3_exploitability,0.0017518827
+cat__vendor_hp,vendor = hp,vendor,0.0014449626
+cat__cwe_CWE-434,cwe = CWE-434,cwe,0.0013523449
+cat__attack_vector_adjacent,attack_vector = adjacent,attack_vector,0.0012427539
+cat__cna_HackerOne,cna = HackerOne,cna,0.0011755663
+cat__cwe_CWE-125,cwe = CWE-125,cwe,0.0011623193
+cat__vendor_f5,vendor = f5,vendor,0.0011110241
+cat__cna_ICS-CERT,cna = ICS-CERT,cna,0.0007954123
+cat__vendor_qualcomm,vendor = qualcomm,vendor,0.00051644986
+cat__cna_Talos,cna = Talos,cna,0.0004817878
+cat__cwe_CWE-284,cwe = CWE-284,cwe,0.00037708826
+cat__vendor_redhat,vendor = redhat,vendor,0.00036485514
+cat__cna_Mozilla Corporation,cna = Mozilla Corporation,cna,0.0003218332
+bin__exploitdb_has_exploit,exploitdb_has_exploit,exploitdb_has_exploit,0.00030124557
+cat__vendor_netgear,vendor = netgear,vendor,0.00016908646
+cat__cwe_CWE-189,cwe = CWE-189,cwe,0.0
+cat__availability_impact_not_scored,availability_impact = not_scored,availability_impact,0.0
+cat__integrity_impact_not_scored,integrity_impact = not_scored,integrity_impact,0.0
+cat__confidentiality_impact_not_scored,confidentiality_impact = not_scored,confidentiality_impact,0.0
+cat__cvss3_source_not_scored,cvss3_source = not_scored,cvss3_source,0.0
+cat__attack_vector_not_scored,attack_vector = not_scored,attack_vector,0.0
+cat__attack_vector_physical,attack_vector = physical,attack_vector,0.0
+bin__nvd_analysed,nvd_analysed,nvd_analysed,0.0
+cat__scope_not_scored,scope = not_scored,scope,0.0
+cat__user_interaction_not_scored,user_interaction = not_scored,user_interaction,0.0
+cat__privileges_required_not_scored,privileges_required = not_scored,privileges_required,0.0
+cat__attack_complexity_not_scored,attack_complexity = not_scored,attack_complexity,0.0
+cat__cna_Jenkins Project,cna = Jenkins Project,cna,0.0
+cat__cna_JPCERT/CC,cna = JPCERT/CC,cna,0.0
+cat__cna_Intel Corporation,cna = Intel Corporation,cna,0.0
+cat__cna_Huawei Technologies,cna = Huawei Technologies,cna,0.0
+cat__cna_Dell,cna = Dell,cna,0.0
+cat__cwe_CWE-310,cwe = CWE-310,cwe,0.0
+cat__cwe_CWE-79,cwe = CWE-79,cwe,0.0
+cat__cwe_CWE-862,cwe = CWE-862,cwe,0.0
+cat__cwe_CWE-476,cwe = CWE-476,cwe,0.0
+cat__vendor_foxitsoftware,vendor = foxitsoftware,vendor,0.0
+cat__cna_WPScan,cna = WPScan,cna,0.0
+cat__vendor_gnu,vendor = gnu,vendor,0.0
+cat__vendor_huawei,vendor = huawei,vendor,0.0
+cat__vendor_intel,vendor = intel,vendor,0.0
+cat__vendor_sun,vendor = sun,vendor,0.0
+cat__vendor_siemens,vendor = siemens,vendor,0.0

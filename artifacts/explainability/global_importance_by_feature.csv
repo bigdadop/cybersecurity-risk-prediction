@@ -1,0 +1,43 @@
+feature,mean_abs_shap,mean_abs_shap_positives,description
+epss_score,0.6367044,0.56064135,EPSS probability published the day before the cutoff
+age_days,0.5970916,0.8644039,Days between the CVE's publication and the cutoff date
+kev_cna_prior_count,0.51355934,0.57648546,KEV entries published by the same CNA added before the cutoff
+kev_product_prior_count,0.4680401,0.46423346,Most KEV entries (added before the cutoff) for any one of the CVE's products
+epss_percentile,0.35996237,0.6704301,EPSS percentile published the day before the cutoff
+kev_vendor_prior_count,0.33340535,0.32747987,KEV entries with the same main vendor added before the cutoff
+cwe,0.30485204,0.33508554,Weakness type (CWE) known at the cutoff
+cvss2_base,0.22003326,0.18306454,CVSS v2 base score from NVD known at the cutoff (mostly older CVEs)
+cvss3_base,0.18809073,0.20712563,"CVSS v3.x base score known at the cutoff (NVD if analysed, else the CNA's score)"
+days_since_first_exploit,0.18238325,0.2382681,Days since the first Exploit-DB exploit (missing if none)
+cna,0.16377127,0.15157542,Organisation (CNA) that published the CVE
+vendor,0.1614583,0.17542861,Main vulnerable vendor in NVD's CPE data known at the cutoff ('unknown' if not analysed)
+affects_os,0.16012895,0.12073976,1 if NVD lists an operating system as vulnerable
+affects_application,0.13063651,0.12273208,1 if NVD lists an application as vulnerable
+n_products,0.12772392,0.2124292,Number of distinct vulnerable products in NVD's CPE data known at the cutoff
+epss_change_30d,0.1119062,0.14897516,Change in EPSS score over the 30 days before the cutoff
+kw_authentication_bypass,0.11180071,0.23308477,1 if the description mentions authentication bypass
+kw_zero_day_language,0.08759911,0.31155193,1 if the description mentions zero day language
+kw_denial_of_service,0.08270907,0.058332935,1 if the description mentions denial of service
+exploitdb_count,0.07697303,0.10725376,Number of public exploits in Exploit-DB dated before the cutoff
+cvss3_exploitability,0.06711739,0.08536487,CVSS v3.x exploitability sub-score known at the cutoff
+integrity_impact,0.064804755,0.06765288,CVSS v3 integrity impact (none / low / high)
+privileges_required,0.059761748,0.054691426,CVSS v3 privileges required (none / low / high)
+cvss3_impact,0.056131467,0.08815548,CVSS v3.x impact sub-score known at the cutoff
+kw_memory_corruption,0.054529425,0.066554345,1 if the description mentions memory corruption
+confidentiality_impact,0.054383144,0.05016977,CVSS v3 confidentiality impact (none / low / high)
+kw_privilege_escalation,0.048825707,0.06301486,1 if the description mentions privilege escalation
+user_interaction,0.038617577,0.04393865,CVSS v3 user interaction (none / required)
+attack_vector,0.037830565,0.02270371,CVSS v3 attack vector (network / adjacent / local / physical)
+availability_impact,0.0309086,0.033983108,CVSS v3 availability impact (none / low / high)
+kw_command_injection,0.026083224,0.038125213,1 if the description mentions command injection
+cvss3_source,0.025771888,0.05351496,"Where the CVSS v3.x score came from: nvd, cna or not_scored"
+kw_remote_code_execution,0.02218131,0.044669654,1 if the description mentions remote code execution
+kw_sql_injection,0.016860368,0.005556216,1 if the description mentions sql injection
+kw_cross_site_scripting,0.014666558,0.0035212582,1 if the description mentions cross site scripting
+attack_complexity,0.010845119,0.015148704,CVSS v3 attack complexity (low / high)
+affects_hardware,0.01064624,0.005712941,1 if NVD lists a hardware device as vulnerable
+scope,0.0072489507,0.0079522,CVSS v3 scope (unchanged / changed)
+kw_path_traversal,0.006349291,0.012557998,1 if the description mentions path traversal
+kw_deserialization,0.003697807,0.012115044,1 if the description mentions deserialization
+exploitdb_has_exploit,0.00030124906,0.00030848745,1 if at least one public exploit was in Exploit-DB before the cutoff
+nvd_analysed,0.0,0.0,1 if NVD had analysed the CVE before the cutoff

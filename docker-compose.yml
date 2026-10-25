@@ -1,0 +1,26 @@
+# Docker Compose setup (optional alternative to Conda).
+#   docker compose build                         build the image
+#   docker compose run --rm pipeline             download data, train, evaluate (first run ~25-40 min)
+#   docker compose up dashboard                  open http://localhost:8510
+# data/ and artifacts/ are shared with the host, so results survive container restarts.
+services:
+  dashboard:
+    build: .
+    image: cyber-risk-prediction:local
+    ports:
+      - "127.0.0.1:${HOST_PORT:-8510}:8501"
+    volumes:
+      - ./data:/app/data
+      - ./artifacts:/app/artifacts
+    restart: unless-stopped
+
+  pipeline:
+    image: cyber-risk-prediction:local
+    profiles: ["pipeline"]
+    command: ["python", "-m", "src.services.pipeline"]
+    environment:
+      NVD_API_KEY: ${NVD_API_KEY:-}
+    volumes:
+      - ./data:/app/data
+      - ./artifacts:/app/artifacts
+      - ./reports:/app/reports

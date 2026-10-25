@@ -1,0 +1,183 @@
+# ---------------------------------------------------------------------------
+# Project configuration for "Cybersecurity Risk Prediction Using Machine Learning".
+#
+# Every stage of the pipeline reads its settings from this file, so the
+# methodology (dates, horizon, models, risk formula) can be changed here
+# without editing the Python code. All paths are relative to the project root.
+# The reasons behind each choice are written down in reports/decisions.md.
+# ---------------------------------------------------------------------------
+
+project:
+  name: "Cybersecurity Risk Prediction Using Machine Learning"
+  random_seed: 42
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  synthetic: data/synthetic
+  artifacts: artifacts
+
+# ---------------------------------------------------------------------------
+# 1. Public data sources (all free, no login needed; see reports/data_feasibility.md)
+# ---------------------------------------------------------------------------
+download:
+  # NVD CVE records, JSON 2.0 yearly feeds. The 2002 feed also holds 1999-2001 CVEs.
+  nvd_feed_url: "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-{year}.{ext}"
+  nvd_first_year: 2002
+  # NVD CVE Change History API. We only fetch "Initial Analysis" events, which tell
+  # us WHEN NVD first added its CVSS score, CWE and product (CPE) data to a CVE.
+  nvd_history_url: "https://services.nvd.nist.gov/rest/json/cvehistory/2.0"
+  nvd_history_start: "2016-01-01"
+  nvd_history_window_days: 120        # the API allows at most 120 days per query
+  nvd_history_page_size: 5000         # the API maximum
+  # CISA Known Exploited Vulnerabilities (KEV) catalogue.
+  kev_url: "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+  # FIRST EPSS daily score files (one file per day since 2021-04-14).
+  epss_url: "https://epss.empiricalsecurity.com/epss_scores-{date}.csv.gz"
+  # Exploit-DB index of public exploits (we download the CSV index only, never exploit code).
+  exploitdb_url: "https://gitlab.com/exploit-database/exploitdb/-/raw/main/files_exploits.csv"
+  request_timeout_seconds: 180
+  user_agent: "cybersecurity-risk-prediction/1.0 (university research prototype)"
+
+# ---------------------------------------------------------------------------
+# 2. Prediction task (see reports/methodology.md, "Label definition")
+#
+# Observation unit : one CVE on one cutoff date T.
+# Eligible CVEs    : published before T, not rejected, and not yet in KEV before T.
+# Label            : 1 if CISA adds the CVE to KEV in the window [T, T + horizon).
+# Features         : only information whose timestamp is before T.
+# ---------------------------------------------------------------------------
+study:
+  horizon_days: 90
+  # Quarterly cutoffs (1 Jan, 1 Apr, 1 Jul, 1 Oct). Each range is inclusive.
+  # The 90-day label windows never overlap, so every KEV addition is used at most once,
+  # and each split's last label window ends before the next split starts.
+  splits:
+    train:      {first: "2022-01-01", last: "2023-10-01"}
+    validation: {first: "2024-01-01", last: "2024-10-01"}
+    test:       {first: "2025-01-01", last: "2026-07-01"}
+  # Negatives are randomly down-sampled in train/validation only (memory), and given
+  # weight 1/rate so that the weighted data still has the real class balance.
+  # The test split is never down-sampled.
+  negative_sample_rate: 0.05
+  # Ranking cut-offs for precision@k / recall@k (fixed before running experiments).
+  k_values: [10, 25, 50, 100, 250, 500]
+
+features:
+  # Description keyword flags. Each flag is 1 if any of its phrases appears.
+  description_keywords:
+    remote_code_execution: ["remote code execution", "execute arbitrary code", "arbitrary code execution", "code execution"]
+    command_injection: ["command injection", "os command", "execute arbitrary commands", "arbitrary command"]
+    authentication_bypass: ["authentication bypass", "bypass authentication", "unauthenticated", "without authentication"]
+    sql_injection: ["sql injection"]
+    deserialization: ["deserializ"]
+    path_traversal: ["path traversal", "directory traversal"]
+    privilege_escalation: ["privilege escalation", "escalate privileges", "elevation of privilege", "gain privileges"]
+    memory_corruption: ["buffer overflow", "use-after-free", "use after free", "out-of-bounds write", "heap overflow", "memory corruption", "type confusion"]
+    cross_site_scripting: ["cross-site scripting", "xss"]
+    denial_of_service: ["denial of service"]
+    zero_day_language: ["exploited in the wild", "actively exploited", "may have been exploited", "limited, targeted attack"]
+  # Categorical features keep only their most frequent training values; rarer ones
+  # become "infrequent" inside the scikit-learn encoder.
+  max_categories: 25
+
+# ---------------------------------------------------------------------------
+# 3. Models
+# ---------------------------------------------------------------------------
+models:
+  # The model with the best validation PR-AUC becomes the "selected" model.
+  selection_metric: pr_auc
+  logistic_regression:
+    grid:
+      C: [0.1, 1.0]
+  random_forest:
+    n_estimators: 300
+    grid:
+      min_samples_leaf: [5, 20]
+      max_depth: [12, null]
+  xgboost:
+    n_estimators: 400
+    grid:
+      max_depth: [3, 6]
+      learning_rate: [0.05, 0.1]
+    subsample: 0.8
+    colsample_bytree: 0.8
+  # Probability calibration of the selected model: Platt scaling on the log-odds,
+  # fitted on the validation split (see src/models/train_classifier.py).
+  calibration_method: platt_log_odds
+  # Feature-group ablations re-train the selected model type without one group.
+  ablations:
+    without_epss: [epss_score, epss_percentile, epss_change_30d]
+    without_threat_history: [kev_vendor_prior_count, kev_product_prior_count, kev_cna_prior_count]
+    without_exploit_db: [exploitdb_count, exploitdb_has_exploit, days_since_first_exploit]
+
+# Severity / impact regression: predicts the CVSS v3.x impact sub-score (0-6) that
+# NVD assigns, from text available at publication. Used only when a CVE has no
+# CVSS v3.x score on the scoring date.
+regression:
+  target: nvd_cvss3_impact
+  splits:
+    train:      {first: "2016-01-01", last: "2023-12-31"}
+    validation: {first: "2024-01-01", last: "2024-12-31"}
+    test:       {first: "2025-01-01", last: "2026-12-31"}
+  tfidf_max_features: 40000
+  ridge_alpha_grid: [0.3, 1.0, 3.0]
+  # XGBoost gets a smaller vocabulary: with 40,000 text columns it needed ~8 GB of RAM.
+  xgboost:
+    tfidf_max_features: 5000
+    n_estimators: 400
+    max_depth: 6
+    learning_rate: 0.1
+
+evaluation:
+  bootstrap_samples: 200
+  calibration_bins: 10
+  # Operating point for the confusion matrix: flag the top-N CVEs at every cutoff.
+  alert_budget_per_cutoff: 100
+
+explainability:
+  # SHAP is computed on all test positives plus this many random test negatives.
+  background_negatives: 3000
+  top_features_per_prediction: 5
+
+# ---------------------------------------------------------------------------
+# 4. Synthetic asset inventory (DEMONSTRATION DATA - not real organisational assets)
+# ---------------------------------------------------------------------------
+synthetic_inventory:
+  n_assets: 240
+  seed: 42
+  # Fraction of a product's CVEs that apply to the version an asset runs.
+  version_applicability: 0.35
+  # Mean days to patch (exponential distribution) by patch-management maturity.
+  patch_delay_mean_days: {fast: 14, standard: 45, slow: 150}
+  # Chance that a vulnerability is never patched on that asset.
+  never_patched_probability: {fast: 0.01, standard: 0.04, slow: 0.12}
+
+# ---------------------------------------------------------------------------
+# 5. Risk scoring (application-defined, NOT an industry standard; see methodology)
+#
+#   likelihood L = exposure_factor x (1 - prod(1 - p_i))   over the asset's open CVEs
+#   impact     I = criticality_weight x technical_impact    (technical impact in 0-1)
+#   risk score   = 100 x L x I                              (range 0-100)
+# ---------------------------------------------------------------------------
+risk_scoring:
+  # Dates on which asset rankings are produced. "latest" = the day before the data
+  # snapshot (outcomes not yet known). The backtest date has known outcomes.
+  scoring_dates: {current: latest, backtest: "2026-07-01"}
+  # Probability used for a CVE that is already in KEV on the scoring date.
+  known_exploited_probability: 1.0
+  # Assumption, not learned from data: attackers reach internet-facing assets more easily.
+  exposure_factor: {internet_facing: 1.0, internal: 0.5}
+  # How the technical impact of an asset's open CVEs is combined:
+  #   likelihood_weighted -> average impact weighted by each CVE's probability
+  #   max                 -> impact of the worst open CVE
+  impact_aggregation: likelihood_weighted
+  # Business criticality tier (1 = low ... 4 = critical) -> weight in 0-1.
+  criticality_weight: {1: 0.25, 2: 0.5, 3: 0.75, 4: 1.0}
+  # Application-defined risk categories on the 0-100 score (lower bound of each band).
+  categories:
+    Critical: 50
+    High: 25
+    Medium: 10
+    Low: 0

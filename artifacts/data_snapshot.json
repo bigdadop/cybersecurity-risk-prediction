@@ -1,0 +1,620 @@
+{
+  "snapshot_date": "2026-10-25",
+  "sources": {
+    "epss": {
+      "files": {
+        "2021-12-01": {
+          "actual_date": "2021-12-01",
+          "downloaded_utc": "2026-10-25T15:26:26Z",
+          "file": "epss_scores-2021-12-01.csv.gz",
+          "model_line": ""
+        },
+        "2021-12-31": {
+          "actual_date": "2021-12-31",
+          "downloaded_utc": "2026-10-25T15:26:28Z",
+          "file": "epss_scores-2021-12-31.csv.gz",
+          "model_line": ""
+        },
+        "2022-03-01": {
+          "actual_date": "2022-03-01",
+          "downloaded_utc": "2026-10-25T15:26:29Z",
+          "file": "epss_scores-2022-03-01.csv.gz",
+          "model_line": "#model_version:v2022.01.01,score_date:2022-03-01T00:00:00+0000"
+        },
+        "2022-03-31": {
+          "actual_date": "2022-03-31",
+          "downloaded_utc": "2026-10-25T15:26:29Z",
+          "file": "epss_scores-2022-03-31.csv.gz",
+          "model_line": "#model_version:v2022.01.01,score_date:2022-03-31T00:00:00+0000"
+        },
+        "2022-05-31": {
+          "actual_date": "2022-05-31",
+          "downloaded_utc": "2026-10-25T15:26:30Z",
+          "file": "epss_scores-2022-05-31.csv.gz",
+          "model_line": "#model_version:v2022.01.01,score_date:2022-05-31T00:00:00+0000"
+        },
+        "2022-06-30": {
+          "actual_date": "2022-06-30",
+          "downloaded_utc": "2026-10-25T15:26:31Z",
+          "file": "epss_scores-2022-06-30.csv.gz",
+          "model_line": "#model_version:v2022.01.01,score_date:2022-06-30T00:00:00+0000"
+        },
+        "2022-08-31": {
+          "actual_date": "2022-08-31",
+          "downloaded_utc": "2026-10-25T15:26:32Z",
+          "file": "epss_scores-2022-08-31.csv.gz",
+          "model_line": "#model_version:v2022.01.01,score_date:2022-08-31T00:00:00+0000"
+        },
+        "2022-09-30": {
+          "actual_date": "2022-09-30",
+          "downloaded_utc": "2026-10-25T15:26:33Z",
+          "file": "epss_scores-2022-09-30.csv.gz",
+          "model_line": "#model_version:v2022.01.01,score_date:2022-09-30T00:00:00+0000"
+        },
+        "2022-12-01": {
+          "actual_date": "2022-12-01",
+          "downloaded_utc": "2026-10-25T15:26:34Z",
+          "file": "epss_scores-2022-12-01.csv.gz",
+          "model_line": "#model_version:v2022.01.01,score_date:2022-12-01T00:00:00+0000"
+        },
+        "2022-12-31": {
+          "actual_date": "2022-12-31",
+          "downloaded_utc": "2026-10-25T15:26:34Z",
+          "file": "epss_scores-2022-12-31.csv.gz",
+          "model_line": "#model_version:v2022.01.01,score_date:2022-12-31T00:00:00+0000"
+        },
+        "2023-03-01": {
+          "actual_date": "2023-03-01",
+          "downloaded_utc": "2026-10-25T15:26:36Z",
+          "file": "epss_scores-2023-03-01.csv.gz",
+          "model_line": "#model_version:v2022.01.01,score_date:2023-03-01T00:00:00+0000"
+        },
+        "2023-03-31": {
+          "actual_date": "2023-03-31",
+          "downloaded_utc": "2026-10-25T15:26:37Z",
+          "file": "epss_scores-2023-03-31.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2023-03-31T00:00:00+0000"
+        },
+        "2023-05-31": {
+          "actual_date": "2023-05-31",
+          "downloaded_utc": "2026-10-25T15:26:37Z",
+          "file": "epss_scores-2023-05-31.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2023-05-31T00:00:00+0000"
+        },
+        "2023-06-30": {
+          "actual_date": "2023-06-30",
+          "downloaded_utc": "2026-10-25T15:26:38Z",
+          "file": "epss_scores-2023-06-30.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2023-06-30T00:00:00+0000"
+        },
+        "2023-08-31": {
+          "actual_date": "2023-08-31",
+          "downloaded_utc": "2026-10-25T15:26:39Z",
+          "file": "epss_scores-2023-08-31.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2023-08-31T00:00:00+0000"
+        },
+        "2023-09-30": {
+          "actual_date": "2023-09-30",
+          "downloaded_utc": "2026-10-25T15:26:40Z",
+          "file": "epss_scores-2023-09-30.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2023-09-30T00:00:00+0000"
+        },
+        "2023-12-01": {
+          "actual_date": "2023-12-01",
+          "downloaded_utc": "2026-10-25T15:26:41Z",
+          "file": "epss_scores-2023-12-01.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2023-12-01T00:00:00+0000"
+        },
+        "2023-12-31": {
+          "actual_date": "2023-12-31",
+          "downloaded_utc": "2026-10-25T15:26:42Z",
+          "file": "epss_scores-2023-12-31.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2023-12-31T00:00:00+0000"
+        },
+        "2024-03-01": {
+          "actual_date": "2024-03-01",
+          "downloaded_utc": "2026-10-25T15:26:43Z",
+          "file": "epss_scores-2024-03-01.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2024-03-01T00:00:00+0000"
+        },
+        "2024-03-31": {
+          "actual_date": "2024-03-31",
+          "downloaded_utc": "2026-10-25T15:26:44Z",
+          "file": "epss_scores-2024-03-31.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2024-03-31T00:00:00+0000"
+        },
+        "2024-05-31": {
+          "actual_date": "2024-05-31",
+          "downloaded_utc": "2026-10-25T15:26:45Z",
+          "file": "epss_scores-2024-05-31.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2024-05-31T00:00:00+0000"
+        },
+        "2024-06-30": {
+          "actual_date": "2024-06-30",
+          "downloaded_utc": "2026-10-25T15:26:46Z",
+          "file": "epss_scores-2024-06-30.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2024-06-30T00:00:00+0000"
+        },
+        "2024-08-31": {
+          "actual_date": "2024-08-31",
+          "downloaded_utc": "2026-10-25T15:26:47Z",
+          "file": "epss_scores-2024-08-31.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2024-08-31T00:00:00+0000"
+        },
+        "2024-09-30": {
+          "actual_date": "2024-09-30",
+          "downloaded_utc": "2026-10-25T15:26:48Z",
+          "file": "epss_scores-2024-09-30.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2024-09-30T00:00:00+0000"
+        },
+        "2024-12-01": {
+          "actual_date": "2024-11-30",
+          "downloaded_utc": "2026-10-25T15:28:23Z",
+          "file": "epss_scores-2024-11-30.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2024-11-30T00:00:00+0000"
+        },
+        "2024-12-31": {
+          "actual_date": "2024-12-31",
+          "downloaded_utc": "2026-10-25T15:28:24Z",
+          "file": "epss_scores-2024-12-31.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2024-12-31T00:00:00+0000"
+        },
+        "2025-03-01": {
+          "actual_date": "2025-03-01",
+          "downloaded_utc": "2026-10-25T15:28:26Z",
+          "file": "epss_scores-2025-03-01.csv.gz",
+          "model_line": "#model_version:v2023.03.01,score_date:2025-03-01T00:00:00+0000"
+        },
+        "2025-03-31": {
+          "actual_date": "2025-03-31",
+          "downloaded_utc": "2026-10-25T15:28:27Z",
+          "file": "epss_scores-2025-03-31.csv.gz",
+          "model_line": "#model_version:v2025.03.14,score_date:2025-03-31T12:55:00Z"
+        },
+        "2025-05-31": {
+          "actual_date": "2025-05-31",
+          "downloaded_utc": "2026-10-25T15:28:28Z",
+          "file": "epss_scores-2025-05-31.csv.gz",
+          "model_line": "#model_version:v2025.03.14,score_date:2025-05-31T12:55:00Z"
+        },
+        "2025-06-30": {
+          "actual_date": "2025-06-30",
+          "downloaded_utc": "2026-10-25T15:28:29Z",
+          "file": "epss_scores-2025-06-30.csv.gz",
+          "model_line": "#model_version:v2025.03.14,score_date:2025-06-30T12:55:00Z"
+        },
+        "2025-08-31": {
+          "actual_date": "2025-08-31",
+          "downloaded_utc": "2026-10-25T15:28:30Z",
+          "file": "epss_scores-2025-08-31.csv.gz",
+          "model_line": "#model_version:v2025.03.14,score_date:2025-08-31T12:55:00Z"
+        },
+        "2025-09-30": {
+          "actual_date": "2025-09-30",
+          "downloaded_utc": "2026-10-25T15:28:31Z",
+          "file": "epss_scores-2025-09-30.csv.gz",
+          "model_line": "#model_version:v2025.03.14,score_date:2025-09-30T12:55:00Z"
+        },
+        "2025-12-01": {
+          "actual_date": "2025-12-01",
+          "downloaded_utc": "2026-10-25T15:28:34Z",
+          "file": "epss_scores-2025-12-01.csv.gz",
+          "model_line": "#model_version:v2025.03.14,score_date:2025-12-01T12:55:00Z"
+        },
+        "2025-12-31": {
+          "actual_date": "2025-12-31",
+          "downloaded_utc": "2026-10-25T15:28:35Z",
+          "file": "epss_scores-2025-12-31.csv.gz",
+          "model_line": "#model_version:v2025.03.14,score_date:2025-12-31T12:55:00Z"
+        },
+        "2026-03-01": {
+          "actual_date": "2026-03-01",
+          "downloaded_utc": "2026-10-25T15:28:36Z",
+          "file": "epss_scores-2026-03-01.csv.gz",
+          "model_line": "#model_version:v2025.03.14,score_date:2026-03-01T12:55:00Z"
+        },
+        "2026-03-31": {
+          "actual_date": "2026-03-31",
+          "downloaded_utc": "2026-10-25T15:28:37Z",
+          "file": "epss_scores-2026-03-31.csv.gz",
+          "model_line": "#model_version:v2025.03.14,score_date:2026-03-31T12:55:00Z"
+        },
+        "2026-05-31": {
+          "actual_date": "2026-05-31",
+          "downloaded_utc": "2026-10-25T15:28:39Z",
+          "file": "epss_scores-2026-05-31.csv.gz",
+          "model_line": "#model_version:v2025.03.14,score_date:2026-05-31T12:55:00Z"
+        },
+        "2026-06-30": {
+          "actual_date": "2026-06-30",
+          "downloaded_utc": "2026-10-25T15:28:40Z",
+          "file": "epss_scores-2026-06-30.csv.gz",
+          "model_line": "#model_version:v2026.06.15,score_date:2026-06-30T12:00:29Z"
+        },
+        "2026-09-24": {
+          "actual_date": "2026-09-24",
+          "downloaded_utc": "2026-10-25T15:28:41Z",
+          "file": "epss_scores-2026-09-24.csv.gz",
+          "model_line": "#model_version:v2026.06.15,score_date:2026-09-24T12:00:20Z"
+        },
+        "2026-10-24": {
+          "actual_date": "2026-10-24",
+          "downloaded_utc": "2026-10-25T15:28:42Z",
+          "file": "epss_scores-2026-10-24.csv.gz",
+          "model_line": "#model_version:v2026.06.15,score_date:2026-10-24T12:03:08Z"
+        }
+      },
+      "url": "https://epss.empiricalsecurity.com/epss_scores-{date}.csv.gz"
+    },
+    "exploitdb": {
+      "downloaded_utc": "2026-10-25T15:26:25Z",
+      "file": "exploitdb/files_exploits.csv",
+      "sha256": "4C465D2F342132983CEF39F9E3E4AE76DA61B19B437F92292118E995BE4AC656",
+      "url": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/files_exploits.csv"
+    },
+    "kev": {
+      "catalog_version": "2026.10.23",
+      "count": 1756,
+      "date_released": "2026-10-23T19:30:18.9209Z",
+      "downloaded_utc": "2026-10-25T15:26:23Z",
+      "file": "kev/known_exploited_vulnerabilities.json",
+      "sha256": "97A6E54BC74C651AB3C55657191DB9ADEC6C63B05CA54E4205327CFD97A8FB70",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+    },
+    "nvd_feeds": {
+      "2002": {
+        "downloaded_utc": "2026-10-25T15:28:45Z",
+        "file": "nvd/nvdcve-2.0-2002.json.gz",
+        "nvd_last_modified": "2026-10-21T03:05:32-04:00",
+        "sha256_uncompressed": "C35BB65F62754CC4EE011F5C43CA084A9266F016A609F9D23ED57CBDD03005BB",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2002.json.gz"
+      },
+      "2003": {
+        "downloaded_utc": "2026-10-25T15:28:46Z",
+        "file": "nvd/nvdcve-2.0-2003.json.gz",
+        "nvd_last_modified": "2026-10-21T03:05:30-04:00",
+        "sha256_uncompressed": "E8E7C63F304B544AE8FA5768B8B75B9EED9673475FBC98C6F7626159789A6FC1",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2003.json.gz"
+      },
+      "2004": {
+        "downloaded_utc": "2026-10-25T15:28:47Z",
+        "file": "nvd/nvdcve-2.0-2004.json.gz",
+        "nvd_last_modified": "2026-10-21T03:05:28-04:00",
+        "sha256_uncompressed": "E9826F448EC70EE7ACB5E73178E5EADCD7187FA5E524AC824CD5C48943F574FC",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2004.json.gz"
+      },
+      "2005": {
+        "downloaded_utc": "2026-10-25T15:28:48Z",
+        "file": "nvd/nvdcve-2.0-2005.json.gz",
+        "nvd_last_modified": "2026-10-21T03:05:25-04:00",
+        "sha256_uncompressed": "EF0783FD2178DFE857A9C8C7DF4DCEE5EB1400BDFAB01B5FA329F69365A47B6D",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2005.json.gz"
+      },
+      "2006": {
+        "downloaded_utc": "2026-10-25T15:28:49Z",
+        "file": "nvd/nvdcve-2.0-2006.json.gz",
+        "nvd_last_modified": "2026-10-25T03:02:56-04:00",
+        "sha256_uncompressed": "AB189456CEA554FBB78BA042292C3910C205D5C84C98EB0F0AC7F3D3BD2F29F7",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2006.json.gz"
+      },
+      "2007": {
+        "downloaded_utc": "2026-10-25T15:28:51Z",
+        "file": "nvd/nvdcve-2.0-2007.json.gz",
+        "nvd_last_modified": "2026-10-21T03:05:16-04:00",
+        "sha256_uncompressed": "58F8669FFA92407C55A0E28ED4B266BDE64894D799AD6654AB08FF932E505EE4",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2007.json.gz"
+      },
+      "2008": {
+        "downloaded_utc": "2026-10-25T15:28:52Z",
+        "file": "nvd/nvdcve-2.0-2008.json.gz",
+        "nvd_last_modified": "2026-10-21T03:05:11-04:00",
+        "sha256_uncompressed": "791DB23A89B683F4DE0A46C1A7CC2ACF5BDDCD63401A76293B17A6E1AF2B2972",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2008.json.gz"
+      },
+      "2009": {
+        "downloaded_utc": "2026-10-25T15:28:53Z",
+        "file": "nvd/nvdcve-2.0-2009.json.gz",
+        "nvd_last_modified": "2026-10-21T03:05:05-04:00",
+        "sha256_uncompressed": "ED280BB80D744A1663321904AA450519DDC6161D9F9FC5AA402E7DFA698E938B",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2009.json.gz"
+      },
+      "2010": {
+        "downloaded_utc": "2026-10-25T15:28:54Z",
+        "file": "nvd/nvdcve-2.0-2010.json.gz",
+        "nvd_last_modified": "2026-10-21T03:05:00-04:00",
+        "sha256_uncompressed": "50E2B452FF2C097B254290820BB6AEE2FFECFEB2FAB9047A52BA3909651E52E7",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2010.json.gz"
+      },
+      "2011": {
+        "downloaded_utc": "2026-10-25T15:28:56Z",
+        "file": "nvd/nvdcve-2.0-2011.json.gz",
+        "nvd_last_modified": "2026-10-21T03:04:54-04:00",
+        "sha256_uncompressed": "F04A42AEC23FD771EA35118F36C735649EF7833F8348D584757AAC39D3AD37B4",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2011.json.gz"
+      },
+      "2012": {
+        "downloaded_utc": "2026-10-25T15:28:57Z",
+        "file": "nvd/nvdcve-2.0-2012.json.gz",
+        "nvd_last_modified": "2026-10-24T03:03:38-04:00",
+        "sha256_uncompressed": "15EC90D9E4381A66ABFD7A566FBC5452560A6573FFBD7B8DB6DD80629CA5750F",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2012.json.gz"
+      },
+      "2013": {
+        "downloaded_utc": "2026-10-25T15:28:58Z",
+        "file": "nvd/nvdcve-2.0-2013.json.gz",
+        "nvd_last_modified": "2026-10-21T03:04:42-04:00",
+        "sha256_uncompressed": "4EE367EFDB9E0ABF7C609A86ACAE69292E576AC979B06167B0454155F99C53D7",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2013.json.gz"
+      },
+      "2014": {
+        "downloaded_utc": "2026-10-25T15:29:00Z",
+        "file": "nvd/nvdcve-2.0-2014.json.gz",
+        "nvd_last_modified": "2026-10-24T03:03:32-04:00",
+        "sha256_uncompressed": "AE349DF539CD0E32FBAB6C702CD65012A31C14BCABD220C60034A5295DC577D9",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2014.json.gz"
+      },
+      "2015": {
+        "downloaded_utc": "2026-10-25T15:29:01Z",
+        "file": "nvd/nvdcve-2.0-2015.json.gz",
+        "nvd_last_modified": "2026-10-24T03:03:27-04:00",
+        "sha256_uncompressed": "7F9CEACE02755EF540CBAF092F38EDED178248E933CADED3AC24E14AB61E19B3",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2015.json.gz"
+      },
+      "2016": {
+        "downloaded_utc": "2026-10-25T15:29:02Z",
+        "file": "nvd/nvdcve-2.0-2016.json.gz",
+        "nvd_last_modified": "2026-10-24T03:03:20-04:00",
+        "sha256_uncompressed": "5757890875B6E3A025CD88AF426081A7FE2DAA432B7E5D4318FDD7805509FAD7",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2016.json.gz"
+      },
+      "2017": {
+        "downloaded_utc": "2026-10-25T15:29:04Z",
+        "file": "nvd/nvdcve-2.0-2017.json.gz",
+        "nvd_last_modified": "2026-10-24T03:03:11-04:00",
+        "sha256_uncompressed": "9018A8FEA562DE7F3F047DCA5A8D2EEFB8B55A399B0BE93771EE1542C2AF4976",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2017.json.gz"
+      },
+      "2018": {
+        "downloaded_utc": "2026-10-25T15:29:06Z",
+        "file": "nvd/nvdcve-2.0-2018.json.gz",
+        "nvd_last_modified": "2026-10-23T03:03:29-04:00",
+        "sha256_uncompressed": "3120B296172EFA6C95760E7E8EDA77695E5FDE44EC234898232D2ABB7C074646",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2018.json.gz"
+      },
+      "2019": {
+        "downloaded_utc": "2026-10-25T15:29:08Z",
+        "file": "nvd/nvdcve-2.0-2019.json.gz",
+        "nvd_last_modified": "2026-10-24T03:03:00-04:00",
+        "sha256_uncompressed": "B16A58E66881AA780B11C953BF5517EE4F0B4249D67FC3E5F431064A4DB76150",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2019.json.gz"
+      },
+      "2020": {
+        "downloaded_utc": "2026-10-25T15:29:10Z",
+        "file": "nvd/nvdcve-2.0-2020.json.gz",
+        "nvd_last_modified": "2026-10-23T03:03:03-04:00",
+        "sha256_uncompressed": "9A57C446220B8F255441ED3DBF9CDD85E93DD101950F600975865D3356E5807A",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2020.json.gz"
+      },
+      "2021": {
+        "downloaded_utc": "2026-10-25T15:29:13Z",
+        "file": "nvd/nvdcve-2.0-2021.json.gz",
+        "nvd_last_modified": "2026-10-25T03:02:40-04:00",
+        "sha256_uncompressed": "59CE8ED3FBE7EE5858EBC4C2FEDC128AD8EEF3C76AF02ED5A544CEB3538FBAE5",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2021.json.gz"
+      },
+      "2022": {
+        "downloaded_utc": "2026-10-25T15:29:16Z",
+        "file": "nvd/nvdcve-2.0-2022.json.gz",
+        "nvd_last_modified": "2026-10-25T03:02:21-04:00",
+        "sha256_uncompressed": "EE4BD22B10B0D76D1380EE4998D0AEB22588CAF79CD3DE69155EBE8E12C867A7",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2022.json.gz"
+      },
+      "2023": {
+        "downloaded_utc": "2026-10-25T15:29:19Z",
+        "file": "nvd/nvdcve-2.0-2023.json.gz",
+        "nvd_last_modified": "2026-10-25T03:01:59-04:00",
+        "sha256_uncompressed": "53305367F73D72C16689A67C2644AEFA41336E62AAA21CA99315C61B99CF6B41",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2023.json.gz"
+      },
+      "2024": {
+        "downloaded_utc": "2026-10-25T15:29:22Z",
+        "file": "nvd/nvdcve-2.0-2024.json.gz",
+        "nvd_last_modified": "2026-10-25T03:01:33-04:00",
+        "sha256_uncompressed": "E62B00145F8EE90FE28B062A2F9CD1A2B4D4CDB804773BBF9459F2ABDC475169",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2024.json.gz"
+      },
+      "2025": {
+        "downloaded_utc": "2026-10-25T15:29:26Z",
+        "file": "nvd/nvdcve-2.0-2025.json.gz",
+        "nvd_last_modified": "2026-10-25T03:01:04-04:00",
+        "sha256_uncompressed": "E4D730B244487FF869B979C5FBB00E6B55B9C0734CF9AB13FD9126F6CC3CDDEB",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2025.json.gz"
+      },
+      "2026": {
+        "downloaded_utc": "2026-10-25T15:29:31Z",
+        "file": "nvd/nvdcve-2.0-2026.json.gz",
+        "nvd_last_modified": "2026-10-25T03:00:22-04:00",
+        "sha256_uncompressed": "BCF2748117F956B5C1FBC84EFC1F8BC709F33354B034FC585B8592C95DF9C3F0",
+        "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2026.json.gz"
+      }
+    },
+    "nvd_history": {
+      "event": "Initial Analysis",
+      "url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0",
+      "windows": {
+        "2016-01-01": {
+          "downloaded_utc": "2026-10-25T15:31:17Z",
+          "end": "2016-04-30",
+          "events": 2382
+        },
+        "2016-04-30": {
+          "downloaded_utc": "2026-10-25T15:31:25Z",
+          "end": "2016-08-28",
+          "events": 2442
+        },
+        "2016-08-28": {
+          "downloaded_utc": "2026-10-25T15:31:34Z",
+          "end": "2016-12-26",
+          "events": 3152
+        },
+        "2016-12-26": {
+          "downloaded_utc": "2026-10-25T15:31:42Z",
+          "end": "2017-04-25",
+          "events": 4401
+        },
+        "2017-04-25": {
+          "downloaded_utc": "2026-10-25T15:31:51Z",
+          "end": "2017-08-23",
+          "events": 4895
+        },
+        "2017-08-23": {
+          "downloaded_utc": "2026-10-25T15:32:00Z",
+          "end": "2017-12-21",
+          "events": 4695
+        },
+        "2017-12-21": {
+          "downloaded_utc": "2026-10-25T15:32:08Z",
+          "end": "2018-04-20",
+          "events": 4559
+        },
+        "2018-04-20": {
+          "downloaded_utc": "2026-10-25T15:32:16Z",
+          "end": "2018-08-18",
+          "events": 4942
+        },
+        "2018-08-18": {
+          "downloaded_utc": "2026-10-25T15:32:34Z",
+          "end": "2018-12-16",
+          "events": 5650
+        },
+        "2018-12-16": {
+          "downloaded_utc": "2026-10-25T15:32:50Z",
+          "end": "2019-04-15",
+          "events": 6219
+        },
+        "2019-04-15": {
+          "downloaded_utc": "2026-10-25T15:33:11Z",
+          "end": "2019-08-13",
+          "events": 5388
+        },
+        "2019-08-13": {
+          "downloaded_utc": "2026-10-25T15:33:29Z",
+          "end": "2019-12-11",
+          "events": 6381
+        },
+        "2019-12-11": {
+          "downloaded_utc": "2026-10-25T15:33:46Z",
+          "end": "2020-04-09",
+          "events": 6781
+        },
+        "2020-04-09": {
+          "downloaded_utc": "2026-10-25T15:34:04Z",
+          "end": "2020-08-07",
+          "events": 6128
+        },
+        "2020-08-07": {
+          "downloaded_utc": "2026-10-25T15:34:21Z",
+          "end": "2020-12-05",
+          "events": 5632
+        },
+        "2020-12-05": {
+          "downloaded_utc": "2026-10-25T15:36:31Z",
+          "end": "2021-04-04",
+          "events": 5852
+        },
+        "2021-04-04": {
+          "downloaded_utc": "2026-10-25T15:36:48Z",
+          "end": "2021-08-02",
+          "events": 6381
+        },
+        "2021-08-02": {
+          "downloaded_utc": "2026-10-25T15:37:05Z",
+          "end": "2021-11-30",
+          "events": 7282
+        },
+        "2021-11-30": {
+          "downloaded_utc": "2026-10-25T15:37:22Z",
+          "end": "2022-03-30",
+          "events": 7660
+        },
+        "2022-03-30": {
+          "downloaded_utc": "2026-10-25T15:37:40Z",
+          "end": "2022-07-28",
+          "events": 8344
+        },
+        "2022-07-28": {
+          "downloaded_utc": "2026-10-25T15:37:57Z",
+          "end": "2022-11-25",
+          "events": 8489
+        },
+        "2022-11-25": {
+          "downloaded_utc": "2026-10-25T15:38:14Z",
+          "end": "2023-03-25",
+          "events": 8771
+        },
+        "2023-03-25": {
+          "downloaded_utc": "2026-10-25T15:38:32Z",
+          "end": "2023-07-23",
+          "events": 9440
+        },
+        "2023-07-23": {
+          "downloaded_utc": "2026-10-25T15:38:50Z",
+          "end": "2023-11-20",
+          "events": 9551
+        },
+        "2023-11-20": {
+          "downloaded_utc": "2026-10-25T15:39:07Z",
+          "end": "2024-03-19",
+          "events": 7787
+        },
+        "2024-03-19": {
+          "downloaded_utc": "2026-10-25T15:39:17Z",
+          "end": "2024-07-17",
+          "events": 1598
+        },
+        "2024-07-17": {
+          "downloaded_utc": "2026-10-25T15:39:35Z",
+          "end": "2024-11-14",
+          "events": 8997
+        },
+        "2024-11-14": {
+          "downloaded_utc": "2026-10-25T15:40:04Z",
+          "end": "2025-03-14",
+          "events": 11079
+        },
+        "2025-03-14": {
+          "downloaded_utc": "2026-10-25T15:40:30Z",
+          "end": "2025-07-12",
+          "events": 13910
+        },
+        "2025-07-12": {
+          "downloaded_utc": "2026-10-25T15:40:58Z",
+          "end": "2025-11-09",
+          "events": 14314
+        },
+        "2025-11-09": {
+          "downloaded_utc": "2026-10-25T15:41:24Z",
+          "end": "2026-03-09",
+          "events": 14318
+        },
+        "2026-03-09": {
+          "downloaded_utc": "2026-10-25T15:42:09Z",
+          "end": "2026-07-07",
+          "events": 16394
+        },
+        "2026-07-07": {
+          "downloaded_utc": "2026-10-25T15:42:45Z",
+          "end": "2026-10-25",
+          "events": 17195
+        }
+      }
+    },
+    "nvd_sources": {
+      "count": 517,
+      "downloaded_utc": "2026-10-25T15:29:32Z",
+      "file": "nvd/sources.json",
+      "url": "https://services.nvd.nist.gov/rest/json/source/2.0"
+    }
+  },
+  "updated_utc": "2026-10-25T18:18:53Z"
+}

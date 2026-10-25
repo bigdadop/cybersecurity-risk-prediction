@@ -1,0 +1,138 @@
+{
+  "selected_model": "xgboost",
+  "uncalibrated": {
+    "brier": 0.00013227295137187403,
+    "ece": 0.00023494411487725447,
+    "bins": [
+      {
+        "mean_predicted": 8.120321865309245e-07,
+        "observed_rate": 0.0,
+        "count": 208148,
+        "positives": 0.0
+      },
+      {
+        "mean_predicted": 2.2899990713188014e-06,
+        "observed_rate": 4.804296963203889e-06,
+        "count": 208147,
+        "positives": 1.0
+      },
+      {
+        "mean_predicted": 4.3838148292790785e-06,
+        "observed_rate": 9.608593926407779e-06,
+        "count": 208147,
+        "positives": 2.0
+      },
+      {
+        "mean_predicted": 7.398446295123437e-06,
+        "observed_rate": 9.608547764090935e-06,
+        "count": 208148,
+        "positives": 2.0
+      },
+      {
+        "mean_predicted": 1.17804600908383e-05,
+        "observed_rate": 1.9217187852815557e-05,
+        "count": 208147,
+        "positives": 4.0
+      },
+      {
+        "mean_predicted": 1.849040704050528e-05,
+        "observed_rate": 3.8434375705631114e-05,
+        "count": 208147,
+        "positives": 8.0
+      },
+      {
+        "mean_predicted": 2.9756901912878455e-05,
+        "observed_rate": 4.804273882045468e-05,
+        "count": 208148,
+        "positives": 10.0
+      },
+      {
+        "mean_predicted": 5.245732724493243e-05,
+        "observed_rate": 6.726015748485445e-05,
+        "count": 208147,
+        "positives": 14.0
+      },
+      {
+        "mean_predicted": 0.00011395676421398268,
+        "observed_rate": 0.00012491172104330114,
+        "count": 208147,
+        "positives": 26.0
+      },
+      {
+        "mean_predicted": 0.002959064576795885,
+        "observed_rate": 0.0006918154390145473,
+        "count": 208148,
+        "positives": 144.0
+      }
+    ],
+    "mean_predicted": 0.0003200398978045969
+  },
+  "calibrated": {
+    "brier": 0.0001292185794593618,
+    "ece": 0.00021803805652777269,
+    "bins": [
+      {
+        "mean_predicted": 7.845477676977991e-07,
+        "observed_rate": 0.0,
+        "count": 208148,
+        "positives": 0.0
+      },
+      {
+        "mean_predicted": 2.2046097123131236e-06,
+        "observed_rate": 4.804296963203889e-06,
+        "count": 208147,
+        "positives": 1.0
+      },
+      {
+        "mean_predicted": 4.2104516619173245e-06,
+        "observed_rate": 9.608593926407779e-06,
+        "count": 208147,
+        "positives": 2.0
+      },
+      {
+        "mean_predicted": 7.09223889369256e-06,
+        "observed_rate": 9.608547764090935e-06,
+        "count": 208148,
+        "positives": 2.0
+      },
+      {
+        "mean_predicted": 1.1273586218278442e-05,
+        "observed_rate": 1.9217187852815557e-05,
+        "count": 208147,
+        "positives": 4.0
+      },
+      {
+        "mean_predicted": 1.7665418989222665e-05,
+        "observed_rate": 3.8434375705631114e-05,
+        "count": 208147,
+        "positives": 8.0
+      },
+      {
+        "mean_predicted": 2.8379159360663002e-05,
+        "observed_rate": 4.804273882045468e-05,
+        "count": 208148,
+        "positives": 10.0
+      },
+      {
+        "mean_predicted": 4.992301593202515e-05,
+        "observed_rate": 6.726015748485445e-05,
+        "count": 208147,
+        "positives": 14.0
+      },
+      {
+        "mean_predicted": 0.0001081336787018045,
+        "observed_rate": 0.00012491172104330114,
+        "count": 208147,
+        "positives": 26.0
+      },
+      {
+        "mean_predicted": 0.0027784000516119364,
+        "observed_rate": 0.0006918154390145473,
+        "count": 208148,
+        "positives": 144.0
+      }
+    ],
+    "mean_predicted": 0.00030080745006195374
+  },
+  "observed_positive_rate": 0.00010137047111806345
+}

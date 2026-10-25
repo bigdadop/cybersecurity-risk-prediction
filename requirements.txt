@@ -1,0 +1,20 @@
+# Python packages for the Cybersecurity Risk Prediction prototype (pip / Docker).
+# Install with:  pip install -r requirements.txt     (Python 3.12)
+# Versions are identical to environment.yml (the Conda environment).
+pandas==3.1.0
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+# XGBoost CPU-only build (no GPU libraries); macOS uses the normal package, which is CPU-only there.
+xgboost-cpu==3.4.1; platform_system != "Darwin"
+xgboost==3.4.1; platform_system == "Darwin"
+shap==0.52.0
+matplotlib==3.11.2
+plotly==7.1.0
+streamlit==1.66.1
+pyarrow==24.0.0
+pyyaml==6.0.3
+requests==2.34.2
+ijson==3.6.0
+joblib==1.6.0
+pytest==9.1.1

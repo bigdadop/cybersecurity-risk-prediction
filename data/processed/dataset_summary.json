@@ -1,0 +1,176 @@
+{
+  "horizon_days": 90,
+  "negative_sample_rate": 0.05,
+  "kev_complete_until": "2026-10-24",
+  "snapshot_date": "2026-10-25",
+  "cutoffs": [
+    {
+      "split": "train",
+      "cutoff": "2022-01-01",
+      "label_window_end": "2022-03-31",
+      "eligible_cves": 166576,
+      "positives": 275,
+      "prevalence": 0.0016508980885601768
+    },
+    {
+      "split": "train",
+      "cutoff": "2022-04-01",
+      "label_window_end": "2022-06-29",
+      "eligible_cves": 172296,
+      "positives": 160,
+      "prevalence": 0.0009286344430514928
+    },
+    {
+      "split": "train",
+      "cutoff": "2022-07-01",
+      "label_window_end": "2022-09-28",
+      "eligible_cves": 178467,
+      "positives": 30,
+      "prevalence": 0.00016809830388811377
+    },
+    {
+      "split": "train",
+      "cutoff": "2022-10-01",
+      "label_window_end": "2022-12-29",
+      "eligible_cves": 184900,
+      "positives": 16,
+      "prevalence": 8.653326122228231e-05
+    },
+    {
+      "split": "train",
+      "cutoff": "2023-01-01",
+      "label_window_end": "2023-03-31",
+      "eligible_cves": 191094,
+      "positives": 20,
+      "prevalence": 0.00010466053355940009
+    },
+    {
+      "split": "train",
+      "cutoff": "2023-04-01",
+      "label_window_end": "2023-06-29",
+      "eligible_cves": 198030,
+      "positives": 34,
+      "prevalence": 0.00017169115790536787
+    },
+    {
+      "split": "train",
+      "cutoff": "2023-07-01",
+      "label_window_end": "2023-09-28",
+      "eligible_cves": 205102,
+      "positives": 14,
+      "prevalence": 6.825872005148657e-05
+    },
+    {
+      "split": "train",
+      "cutoff": "2023-10-01",
+      "label_window_end": "2023-12-29",
+      "eligible_cves": 211989,
+      "positives": 17,
+      "prevalence": 8.01928401945384e-05
+    },
+    {
+      "split": "validation",
+      "cutoff": "2024-01-01",
+      "label_window_end": "2024-03-30",
+      "eligible_cves": 219721,
+      "positives": 21,
+      "prevalence": 9.55757528866153e-05
+    },
+    {
+      "split": "validation",
+      "cutoff": "2024-04-01",
+      "label_window_end": "2024-06-29",
+      "eligible_cves": 228362,
+      "positives": 12,
+      "prevalence": 5.2548147239908565e-05
+    },
+    {
+      "split": "validation",
+      "cutoff": "2024-07-01",
+      "label_window_end": "2024-09-28",
+      "eligible_cves": 240027,
+      "positives": 26,
+      "prevalence": 0.00010832114720427285
+    },
+    {
+      "split": "validation",
+      "cutoff": "2024-10-01",
+      "label_window_end": "2024-12-29",
+      "eligible_cves": 248492,
+      "positives": 26,
+      "prevalence": 0.00010463113500635836
+    },
+    {
+      "split": "test",
+      "cutoff": "2025-01-01",
+      "label_window_end": "2025-03-31",
+      "eligible_cves": 259488,
+      "positives": 30,
+      "prevalence": 0.00011561228264890862
+    },
+    {
+      "split": "test",
+      "cutoff": "2025-04-01",
+      "label_window_end": "2025-06-29",
+      "eligible_cves": 271361,
+      "positives": 24,
+      "prevalence": 8.844307030118551e-05
+    },
+    {
+      "split": "test",
+      "cutoff": "2025-07-01",
+      "label_window_end": "2025-09-28",
+      "eligible_cves": 282997,
+      "positives": 22,
+      "prevalence": 7.773933999300346e-05
+    },
+    {
+      "split": "test",
+      "cutoff": "2025-10-01",
+      "label_window_end": "2025-12-29",
+      "eligible_cves": 294671,
+      "positives": 34,
+      "prevalence": 0.00011538291857698925
+    },
+    {
+      "split": "test",
+      "cutoff": "2026-01-01",
+      "label_window_end": "2026-03-31",
+      "eligible_cves": 307394,
+      "positives": 37,
+      "prevalence": 0.0001203666955112982
+    },
+    {
+      "split": "test",
+      "cutoff": "2026-04-01",
+      "label_window_end": "2026-06-29",
+      "eligible_cves": 322475,
+      "positives": 31,
+      "prevalence": 9.613148306070238e-05
+    },
+    {
+      "split": "test",
+      "cutoff": "2026-07-01",
+      "label_window_end": "2026-09-28",
+      "eligible_cves": 343088,
+      "positives": 33,
+      "prevalence": 9.61852352749149e-05
+    }
+  ],
+  "scoring_dates": {
+    "current": {
+      "date": "2026-10-25",
+      "eligible_cves": 393524,
+      "known_exploited_cves": 1756,
+      "outcome_known": false,
+      "positives": null
+    },
+    "backtest": {
+      "date": "2026-07-01",
+      "eligible_cves": 343088,
+      "known_exploited_cves": 1630,
+      "outcome_known": true,
+      "positives": 33
+    }
+  }
+}

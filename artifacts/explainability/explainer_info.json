@@ -1,0 +1,22 @@
+{
+  "model_type": "xgboost",
+  "explained_output": "raw score (log-odds) before calibration",
+  "base_value": -8.239778518676758,
+  "sample_rows": 3207,
+  "sample_positives": 211,
+  "max_additivity_error": 1.811981201171875e-05,
+  "categorical_features": [
+    "cvss3_source",
+    "attack_vector",
+    "attack_complexity",
+    "privileges_required",
+    "user_interaction",
+    "scope",
+    "confidentiality_impact",
+    "integrity_impact",
+    "availability_impact",
+    "cwe",
+    "cna",
+    "vendor"
+  ]
+}

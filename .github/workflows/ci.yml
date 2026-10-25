@@ -1,0 +1,129 @@
+# Starts the project on Windows, macOS and Linux exactly as a user does (run.ps1 /
+# run.sh / run.command on a fresh checkout), checks that the dashboard answers on
+# port 8080 and stops cleanly, then checks the installed packages and runs the tests.
+#
+# A fresh checkout has no downloaded public data, so the launcher shows the results
+# that are committed in artifacts/ ("results mode"); the full 40-minute pipeline is
+# not run here (see README.md, "Verification status").
+name: CI
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["**.md", "docs/**"]
+  pull_request:
+    paths-ignore: ["**.md", "docs/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  launcher:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, python: "3.12", venv-python: .venv/Scripts/python.exe }
+          - { os: macos-latest, python: "3.12", venv-python: .venv/bin/python }
+          - { os: ubuntu-latest, python: "3.12", venv-python: .venv/bin/python }
+          # The newest supported version; PYTHON makes run.sh use it instead of a python3.12 on the runner.
+          - { os: ubuntu-latest, python: "3.13", venv-python: .venv/bin/python, use-exact-python: true }
+    env:
+      VENV_PYTHON: ${{ matrix.venv-python }}
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        id: setup-python
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Use exactly Python ${{ matrix.python }} for .venv
+        if: matrix.use-exact-python
+        shell: bash
+        run: echo "PYTHON=${{ steps.setup-python.outputs.python-path }}" >> "$GITHUB_ENV"
+
+      - name: Install the OpenMP runtime (macOS; XGBoost needs it)
+        if: runner.os == 'macOS'
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+          HOMEBREW_NO_INSTALL_CLEANUP: "1"
+        run: brew install libomp
+
+      - name: Line endings after a Windows checkout (.sh LF, .ps1 CRLF)
+        if: runner.os == 'Windows'
+        shell: bash
+        run: |
+          for file in run.sh run.command scripts/run_linux.sh; do
+            if grep -q $'\r' "$file"; then echo "$file has CRLF line endings"; exit 1; fi
+          done
+          grep -q $'\r' run.ps1 || { echo "run.ps1 does not have CRLF line endings"; exit 1; }
+          echo "Line endings OK"
+
+      - name: PowerShell scripts parse without errors (Windows PowerShell 5.1)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          $failed = $false
+          foreach ($file in @("run.ps1", "scripts\run_windows.ps1")) {
+            $tokens = $null; $errors = $null
+            [void][System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path $file).Path, [ref]$tokens, [ref]$errors)
+            if ($errors) { $errors | ForEach-Object { Write-Host "$file line $($_.Extent.StartLineNumber): $($_.Message)" }; $failed = $true }
+            else { Write-Host "$file parses without errors" }
+          }
+          if ($failed) { exit 1 }
+
+      - name: Shell scripts pass ShellCheck
+        if: runner.os == 'Linux' && matrix.python == '3.12'
+        run: |
+          command -v shellcheck >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q shellcheck; }
+          shellcheck run.sh run.command scripts/run_linux.sh
+
+      - name: Smoke test - start the project with ${{ runner.os == 'Windows' && 'run.ps1' || 'run.sh' }} on a fresh checkout
+        run: python scripts/smoke_test.py
+
+      - name: Smoke test - run.command (the macOS double-click file)
+        if: runner.os == 'macOS'
+        run: python scripts/smoke_test.py --launcher run.command
+
+      - name: Smoke test - Ctrl+Break stops the shared launcher (Windows)
+        if: runner.os == 'Windows'
+        run: python scripts/smoke_test.py --launcher launcher
+
+      - name: Installed packages match requirements.txt
+        shell: bash
+        run: |
+          "$VENV_PYTHON" -m pip check
+          "$VENV_PYTHON" - <<'EOF'
+          import sys
+          from src.services.launcher import requirement_problems
+          problems = requirement_problems()
+          print("\n".join(problems) or "Every package pinned in requirements.txt is installed with that version")
+          sys.exit(1 if problems else 0)
+          EOF
+
+      - name: Tests
+        shell: bash
+        env:
+          PYTHONIOENCODING: utf-8
+        run: '"$VENV_PYTHON" -m pytest -q -p no:cacheprovider'
+
+      - name: Upload the launcher logs
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: launcher-logs-${{ matrix.os }}-python${{ matrix.python }}
+          path: .run/
+          include-hidden-files: true
+          if-no-files-found: ignore

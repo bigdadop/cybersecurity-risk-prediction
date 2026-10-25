@@ -1,0 +1,25 @@
+# Conda environment for the Cybersecurity Risk Prediction prototype.
+# Create it once with:   conda env create -f environment.yml
+# Update it later with:  conda env update -f environment.yml --prune
+# The versions here are kept identical to requirements.txt (pip / Docker).
+name: cyber-risk-prediction
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12.15
+  - pandas=3.1.0
+  - numpy=2.5.4
+  - scipy=1.18.1
+  - scikit-learn=1.9.1
+  - xgboost=3.4.1=cpu_*   # CPU build; same version as requirements.txt (PyPI has 3.4.1)
+  - shap=0.52.0
+  - matplotlib=3.11.2
+  - plotly=7.1.0
+  - streamlit=1.66.1
+  - pyarrow=24.0.0
+  - pyyaml=6.0.3
+  - requests=2.34.2
+  - ijson=3.6.0
+  - joblib=1.6.0
+  - pytest=9.1.1

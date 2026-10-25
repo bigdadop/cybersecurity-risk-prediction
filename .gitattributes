@@ -1,0 +1,17 @@
+# Text files are stored with LF line endings in the repository.
+* text=auto
+
+# Shell scripts must keep LF line endings, also in a copy checked out on Windows.
+*.sh text eol=lf
+*.command text eol=lf
+
+# PowerShell scripts use Windows line endings.
+*.ps1 text eol=crlf
+
+# Saved results and data are checked out byte for byte on every system.
+*.parquet binary
+*.joblib binary
+*.png binary
+*.gz binary
+artifacts/** -text
+data/** -text
