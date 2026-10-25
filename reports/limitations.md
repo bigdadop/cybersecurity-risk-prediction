@@ -86,6 +86,7 @@ An honest list of what this prototype cannot show, why, and what it would take t
     checkout, using the committed results;
   * `FORCE_PIPELINE=1` (a complete rebuild) has not been run on Windows or macOS.
 * **Not verified at all:**
+  * Windows 10/11 desktop editions (CI uses Windows Server 2025);
   * Intel Macs (the wheels exist);
   * Windows on ARM;
   * Python 3.13 on Windows and macOS;

@@ -317,19 +317,25 @@ Details for every option: `docs/user_guide.md`.
 
 ### Verification status
 
-What has actually been run, and where:
+What has actually been run, and where. The GitHub Actions column refers to
+[run 40239026021](https://github.com/bigdadop/cybersecurity-risk-prediction/actions/runs/40239026021)
+on commit `de5e399` (2026-10-26). Later runs are shown by the badge above.
 
-| Check | Linux (local, Ubuntu, Python 3.12) | Windows / macOS / Ubuntu (GitHub Actions) |
+| Check | Linux (local; Ubuntu, Python 3.12) | GitHub Actions (fresh checkout) |
 |---|---|---|
-| Full pipeline from the downloaded public data | Run (2026-10-25) | Not run in CI (40 minutes, external downloads) |
-| Launcher start-up, RUNNING, HTTP health, Ctrl+C | Passed (`run.sh`, `run.command`, shared launcher) | See the latest CI run (badge above) |
-| Fresh copy without local data ("results mode") | Passed (local fresh clone) | Every CI run starts from a fresh checkout |
-| Unit tests | 93 passed | See the latest CI run |
+| Full pipeline from the downloaded public data | Run (2026-10-25) | Not run (40 minutes, external downloads) |
+| Start with the launcher: RUNNING, health check, dashboard page | Passed (`run.sh`, `run.command`, shared launcher) | **Windows Server 2025:** passed (`run.ps1`, Windows PowerShell 5.1)<br>**macOS 26, Apple silicon:** passed (`run.sh` and `run.command`, bash 3.2)<br>**Ubuntu 24.04:** passed (`run.sh`, Python 3.12 and 3.13) |
+| Clean stop: exit code 130, port 8080 and lock file released | Passed (Ctrl+C) | **macOS and Ubuntu:** passed (Ctrl+C)<br>**Windows:** passed (Ctrl+Break, shared launcher) |
+| Fresh copy without local data ("results mode") | Passed (local fresh clone) | Passed (every job) |
+| Installed packages match `requirements.txt` | Passed | Passed (every job) |
+| Unit tests | 93 passed | 93 passed (every job) |
 
 **Not verified on any machine:**
 
 * **Intel Macs:** every pinned package publishes wheels for macOS 14 on x86-64 (checked with pip's
   resolver), but nothing was run on one.
+* **Windows 10/11 desktop editions:** CI uses Windows Server 2025, which shares its code base with
+  Windows 11 24H2.
 * **Windows on ARM.**
 * **Python 3.13 on Windows and macOS.**
 * **A real Ctrl+C keypress in a Windows console:** CI sends Ctrl+Break instead, which the launcher
