@@ -1,10 +1,12 @@
 """Model pipelines: valid outputs, reproducibility and artifact round-trips."""
 
 import copy
+import copyreg
 
 import joblib
 import numpy as np
 import pandas as pd
+import xgboost
 
 from src.models.baselines import cvss_ranking_score, epss_ranking_score
 from src.models.train_classifier import fit_pipeline, make_pipeline, predict_probability, weighted_metrics
@@ -49,6 +51,20 @@ def test_model_artifacts_round_trip(config, tmp_path):
     np.testing.assert_array_equal(predict_probability(model, frame, settings), predict_probability(loaded, frame, settings))
     assert load_json(tmp_path / "models" / "unit_test_model.json")["features"][0] == "cve_id"
     assert isinstance(joblib.load(tmp_path / "models" / "unit_test_model.joblib"), type(model))
+
+
+def test_xgboost_models_are_saved_in_a_portable_format(config, tmp_path):
+    settings = copy.deepcopy(config)
+    settings["paths"]["artifacts"] = str(tmp_path)
+    frame = random_model_frame(settings)
+    model = fit_pipeline(make_pipeline("xgboost", {"max_depth": 3, "learning_rate": 0.1}, settings), frame, settings)
+    path = save_model(model, settings, "unit_test_xgboost")
+    # XGBoost's own pickle format stores a compiler-specific random-generator state that
+    # Windows cannot read; the saved file must not contain it
+    assert b"rng_state" not in path.read_bytes()
+    loaded = load_model(settings, "unit_test_xgboost")
+    np.testing.assert_array_equal(predict_probability(model, frame, settings), predict_probability(loaded, frame, settings))
+    assert xgboost.Booster not in copyreg.dispatch_table  # ordinary pickling is unchanged afterwards
 
 
 def test_json_artifacts_replace_nan_with_null(tmp_path):

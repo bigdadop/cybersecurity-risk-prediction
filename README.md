@@ -286,7 +286,7 @@ Details for every option: `docs/user_guide.md`.
 
 ## Tests and continuous integration
 
-* **Unit tests:** `python -m pytest -q` runs 91 tests:
+* **Unit tests:** `python -m pytest -q` runs 93 tests:
   * labels and leakage rules, validation, preprocessing;
   * models, metrics, scoring and ranking;
   * every dashboard page, with and without results;
@@ -324,7 +324,7 @@ What has actually been run, and where:
 | Full pipeline from the downloaded public data | Run (2026-10-25) | Not run in CI (40 minutes, external downloads) |
 | Launcher start-up, RUNNING, HTTP health, Ctrl+C | Passed (`run.sh`, `run.command`, shared launcher) | See the latest CI run (badge above) |
 | Fresh copy without local data ("results mode") | Passed (local fresh clone) | Every CI run starts from a fresh checkout |
-| Unit tests | 91 passed | See the latest CI run |
+| Unit tests | 93 passed | See the latest CI run |
 
 **Not verified on any machine:**
 
@@ -365,7 +365,7 @@ src/risk/                       risk scoring, ranking, categories
 src/explainability/             SHAP explanations
 src/services/                   shared launcher, pipeline orchestration, artifacts, figures, report generation
 app/                            Streamlit dashboard (entry point, pages, components)
-tests/                          91 pytest tests
+tests/                          93 pytest tests
 data/                           raw / interim / processed (created locally) and synthetic (committed); see data/README.md
 artifacts/                      saved results: models, metrics, explanations, rankings, figures (committed)
 reports/                        data_feasibility, methodology, experiment_results, limitations, decisions, traceability, references

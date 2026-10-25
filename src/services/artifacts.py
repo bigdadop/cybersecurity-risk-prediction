@@ -10,8 +10,10 @@ artifacts/
   run_manifest.json            what was run, when, with which package versions
 """
 
+import copyreg
 import json
 import math
+from contextlib import contextmanager
 from pathlib import Path
 
 import joblib
@@ -58,9 +60,47 @@ def load_json(path, default=None):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def restore_booster(model_bytes):
+    """Rebuild an XGBoost booster that was saved in XGBoost's portable model format."""
+    import xgboost
+
+    booster = xgboost.Booster()
+    booster.load_model(bytearray(model_bytes))
+    return booster
+
+
+def _reduce_booster(booster):
+    return restore_booster, (bytes(booster.save_raw("ubj")),)
+
+
+@contextmanager
+def portable_xgboost_pickling():
+    """While active, XGBoost boosters are pickled in XGBoost's portable model format.
+
+    XGBoost's own pickle format also stores the training state, including the text form
+    of the C++ random-number generator. That text differs between C++ libraries, so a
+    model pickled on Linux cannot be loaded on Windows ("input stream corrupted"). The
+    model format holds everything needed for predictions and is the same everywhere."""
+    try:
+        import xgboost
+    except ImportError:
+        yield
+        return
+    previous = copyreg.dispatch_table.get(xgboost.Booster)
+    copyreg.pickle(xgboost.Booster, _reduce_booster)
+    try:
+        yield
+    finally:
+        if previous is None:
+            copyreg.dispatch_table.pop(xgboost.Booster, None)
+        else:
+            copyreg.dispatch_table[xgboost.Booster] = previous
+
+
 def save_model(model, config, name, metadata=None):
     folder = artifact_dir(config, "models")
-    joblib.dump(model, folder / f"{name}.joblib")
+    with portable_xgboost_pickling():
+        joblib.dump(model, folder / f"{name}.joblib")
     if metadata is not None:
         save_json(metadata, folder / f"{name}.json")
     return folder / f"{name}.joblib"

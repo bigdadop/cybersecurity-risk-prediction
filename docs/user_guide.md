@@ -173,7 +173,7 @@ no longer comparable.
 ## 5. Run the tests
 
 ```bash
-python -m pytest -q              # 91 tests; the tests of saved results are skipped if artifacts/ is empty
+python -m pytest -q              # 93 tests; the tests of saved results are skipped if artifacts/ is empty
 python scripts/smoke_test.py     # starts the launcher for this system and checks start-up, HTTP and Ctrl+C
 ```
 

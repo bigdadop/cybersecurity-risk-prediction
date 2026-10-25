@@ -12,7 +12,7 @@ because the public sources change daily.
 | `data_quality.json` | validate | Coverage and counts of the public data |
 | `leakage_audit.json` | validate | Measured leakage paths in today's NVD snapshot |
 | `data_dictionary.csv` | dictionary | Source, meaning, timing rule, preprocessing and limitations of every feature |
-| `models/*.joblib`, `models/*.json` | train, regress | Fitted pipelines and their metadata; `training_summary.json` (grid, selection, calibration) |
+| `models/*.joblib`, `models/*.json` | train, regress | Fitted pipelines and their metadata; `training_summary.json` (grid, selection, calibration). XGBoost parts are stored in XGBoost's portable model format, so the files load on Windows, macOS and Linux (decision D29) |
 | `evaluation/evaluation_summary.json` | evaluate | Test metrics of every method with bootstrap intervals and paired comparisons |
 | `evaluation/metrics_summary.csv`, `metrics_per_cutoff.csv` | evaluate | Pooled and per-cutoff metrics |
 | `evaluation/curves.json`, `calibration.json`, `confusion.json` | evaluate | Curve points, reliability bins, alert-budget and threshold confusion counts |

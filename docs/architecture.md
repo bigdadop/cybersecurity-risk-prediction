@@ -82,6 +82,10 @@ methodological constant lives in the YAML configuration.
 | `artifacts/models/impact_regressor.joblib` | TF-IDF + CNA regression pipeline |
 | `artifacts/models/training_summary.json` | Grid results, selection, calibration parameters |
 
+The files are written by `save_model` in `src/services/artifacts.py`, which stores XGBoost boosters in
+XGBoost's portable model format. XGBoost's own pickle format would also store compiler-specific
+training state that the Windows build cannot read (decision D29).
+
 Inference always goes through the saved pipeline, so the preprocessing at prediction time is exactly
 the preprocessing fitted on the training data. `validate_model_frame` checks the input schema before
 every training or prediction call.

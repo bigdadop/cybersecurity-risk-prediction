@@ -32,6 +32,13 @@ def test_saved_impact_regressor_loads_and_predicts():
     assert np.isfinite(estimates).all() and ((estimates >= 0) & (estimates <= IMPACT_MAX)).all()
 
 
+def test_saved_models_hold_no_compiler_specific_xgboost_state():
+    # XGBoost's own pickle format embeds the text form of a C++ random-generator state, which
+    # differs between compilers: such a model saved on Linux cannot be loaded on Windows.
+    for path in sorted(artifact_dir(CONFIG, "models").glob("*.joblib")):
+        assert b"rng_state" not in path.read_bytes(), path.name
+
+
 def test_saved_results_are_consistent():
     evaluation = load_json(artifact_dir(CONFIG, "evaluation") / "evaluation_summary.json")
     metrics = {row["method"]: row for row in evaluation["metrics"]}
