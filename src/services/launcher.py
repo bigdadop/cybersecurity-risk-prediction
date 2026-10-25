@@ -121,6 +121,9 @@ def hint_for_step(title):
                  "pip keeps downloaded files in its cache. Full log: .run/pip-install.log"]
         if MACOS:
             lines.append("On macOS, XGBoost also needs the OpenMP runtime: brew install libomp")
+        if WINDOWS:
+            lines.append("On Windows, 'DLL load failed' usually means the Microsoft Visual C++ Redistributable")
+            lines.append("(x64) is missing: https://aka.ms/vs/17/release/vc_redist.x64.exe")
         return lines
     if title.startswith("Public data"):
         return ["The download needs internet access to nvd.nist.gov, services.nvd.nist.gov, www.cisa.gov,",

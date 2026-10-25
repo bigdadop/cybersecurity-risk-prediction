@@ -344,6 +344,7 @@ What has actually been run, and where:
 | `Python was not found; run without arguments to install from the Microsoft Store` | Only the Microsoft Store placeholder is installed. Install Python 3.12 from python.org, then open a new PowerShell window |
 | `No suitable Python (3.12 or 3.13 with the venv module) was found` | Install Python 3.12, or point the launcher to an interpreter with `PYTHON` (see Options) |
 | macOS: `Library not loaded: @rpath/libomp.dylib` | `brew install libomp`, then start again |
+| Windows: `DLL load failed` while loading a package | Install the Microsoft Visual C++ Redistributable (x64) from https://aka.ms/vs/17/release/vc_redist.x64.exe, then start again |
 | `Port 8080 is already in use` | The message names the program using the port. Stop it, or use its dashboard if it is this project's. The launcher does not stop other programs |
 | `The launcher is already running for this project` | Use the other window, or stop it with Ctrl+C. If no launcher is running, delete `.run/launcher.lock` |
 | Package installation fails | Check the internet connection or proxy, then start again (downloads are cached). The full log is in `.run/pip-install.log` |

@@ -61,15 +61,22 @@ jobs:
           HOMEBREW_NO_INSTALL_CLEANUP: "1"
         run: brew install libomp
 
+      # Read the bytes with Python: grep on Windows drops the CR characters of text files.
       - name: Line endings after a Windows checkout (.sh LF, .ps1 CRLF)
         if: runner.os == 'Windows'
-        shell: bash
+        shell: python
         run: |
-          for file in run.sh run.command scripts/run_linux.sh; do
-            if grep -q $'\r' "$file"; then echo "$file has CRLF line endings"; exit 1; fi
-          done
-          grep -q $'\r' run.ps1 || { echo "run.ps1 does not have CRLF line endings"; exit 1; }
-          echo "Line endings OK"
+          from pathlib import Path
+          problems = []
+          for name in ["run.sh", "run.command", "scripts/run_linux.sh"]:
+              if b"\r\n" in Path(name).read_bytes():
+                  problems.append(f"{name} has CRLF line endings (bash needs LF)")
+          for name in ["run.ps1", "scripts/run_windows.ps1"]:
+              data = Path(name).read_bytes()
+              if data.count(b"\n") != data.count(b"\r\n"):
+                  problems.append(f"{name} does not have CRLF line endings")
+          print("\n".join(problems) or "Line endings OK: shell scripts LF, PowerShell scripts CRLF")
+          raise SystemExit(1 if problems else 0)
 
       - name: PowerShell scripts parse without errors (Windows PowerShell 5.1)
         if: runner.os == 'Windows'

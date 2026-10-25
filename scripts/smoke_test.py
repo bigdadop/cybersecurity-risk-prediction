@@ -145,7 +145,10 @@ def smoke_test(name, timeout_minutes):
             passed(f"port {PORT} is free again")
             return 0
 
-        interrupt(process)
+        try:
+            interrupt(process)
+        except OSError as error:  # e.g. no console to deliver Ctrl+Break through
+            return failed(f"could not send the interrupt to the launcher: {error}")
         try:
             code = process.wait(timeout=60)
         except subprocess.TimeoutExpired:
