@@ -37,6 +37,7 @@ from src.services.launcher import LOCK_FILE, PORT, http_ok, port_in_use  # noqa:
 
 WINDOWS = os.name == "nt"
 RUNNING = "Application status : RUNNING"
+FAILURE = "FAILED during"
 EXIT_INTERRUPTED = 130
 LAUNCHERS = ["run.ps1", "run.sh", "run.command", "launcher"]
 
@@ -60,11 +61,12 @@ def start(command):
                             stderr=subprocess.STDOUT, **group)
 
 
-def follow_output(process, running):
-    """Show the launcher's output and notice the RUNNING banner."""
+def follow_output(process, running, lines):
+    """Show the launcher's output, keep it, and notice the RUNNING banner."""
     for raw in iter(process.stdout.readline, b""):
         line = raw.decode("utf-8", "replace").rstrip()
         print(f"  | {line}", flush=True)
+        lines.append(line)
         if RUNNING in line:
             running.set()
 
@@ -117,8 +119,8 @@ def smoke_test(name, timeout_minutes):
     print(f"Starting: {' '.join(command)}", flush=True)
     started = time.monotonic()
     process = start(command)
-    running = threading.Event()
-    reader = threading.Thread(target=follow_output, args=(process, running), daemon=True)
+    running, lines = threading.Event(), []
+    reader = threading.Thread(target=follow_output, args=(process, running, lines), daemon=True)
     reader.start()
     try:
         deadline = started + timeout_minutes * 60
@@ -129,6 +131,9 @@ def smoke_test(name, timeout_minutes):
             if time.monotonic() > deadline:
                 return failed(f"the launcher did not report RUNNING within {timeout_minutes:g} minutes")
         passed(f"the launcher reported RUNNING after {time.monotonic() - started:.0f} s")
+        false_alarms = [line.strip() for line in lines if FAILURE in line]
+        if false_alarms:
+            return failed(f"the launcher started but printed a failure message: {false_alarms[0]}")
 
         if not http_ok("/_stcore/health", "ok"):
             return failed(f"http://127.0.0.1:{PORT}/_stcore/health did not answer 'ok'")

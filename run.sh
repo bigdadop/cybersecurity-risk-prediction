@@ -16,7 +16,9 @@
 #    PYTHON=/path/to/python3.12   interpreter used to create .venv
 #    NVD_API_KEY=...    faster NVD downloads (can also be set in .env)
 # =============================================================================
-set -Eeuo pipefail
+# No "set -E": the ERR trap must not run inside functions and $(...) that are only used as
+# conditions (bash 3.2, the default on macOS, would print false FAILED messages).
+set -euo pipefail
 
 ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
 readonly ROOT
